@@ -343,11 +343,11 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "documentos-transferencia-veiculo-parana",
     "title": "Documentos e transferência de veículo no Paraná",
-    "description": "Transferência de veículo no Paraná: veja a regra de assinatura eletrônica da ATPV-e desde 26/11/2026, as exceções e como conferir se o registro mudou.",
+    "description": "Vai transferir um carro no Paraná? Saiba quando assinar a ATPV-e pelo app CNH do Brasil, quais alternativas o Detran-PR admite e o que guardar.",
     "category": "Documentação",
     "datePublished": "2026-11-08",
-    "dateModified": "2026-11-27",
-    "readingMinutes": 4,
+    "dateModified": "2026-11-30",
+    "readingMinutes": 5,
     "answer": "Desde 26 de novembro de 2026, o Detran-PR exige assinatura eletrônica avançada ou qualificada nas ATPV-e apresentadas ao órgão. Há exceções para determinados processos anteriores e transferências interestaduais. Emitir ou assinar a autorização não conclui a transferência: acompanhe o registro até a confirmação.",
     "image": "/images/vehicles/renault-kardian-iconic-1-0-turbo-automatico-2026/01.webp",
     "imageAlt": "Renault Kardian preto visto de frente e de lado na Carplus Autos",
@@ -380,12 +380,25 @@ export const blogPosts: BlogPost[] = [
         "title": "O que mudou na assinatura da ATPV-e em 26 de novembro de 2026?",
         "paragraphs": [
           "A Portaria 1.913 do Detran-PR passou a exigir assinatura eletrônica avançada ou qualificada para a ATPV-e apresentada ao órgão. Uma foto da assinatura ou o PDF impresso e assinado à mão não equivalem à assinatura eletrônica aceita. Use os canais indicados pelo Detran-PR e, se alguém assinar em nome de outra pessoa ou de uma empresa, confira a documentação de representação.",
-          "O Detran-PR descreve exceções para documentos anteriores que já tinham firma reconhecida até 25/11/2026, processos com etapa irreversível já constituída sob a regra anterior e saídas do Paraná para estados cujos sistemas ainda não se comunicam com o paranaense. Se a negociação se encaixar em uma dessas situações, confirme com o órgão qual documento é aceito antes de refazer a assinatura."
+          "As exceções dependem do documento e da situação. O CRV físico antigo válido segue o seu próprio procedimento. Para ATPV-e já assinada, processos em andamento ou transferências entre estados, confira na cartilha a regra aplicável antes de emitir ou assinar novamente. Ao trazer um veículo de outro estado para o Paraná, a cartilha prevê situação específica para documento já assinado em papel sob procedimento anterior válido; não combine assinatura física e digital no mesmo arquivo."
         ],
         "bullets": [
           "Antes de fechar em Curitiba, confirme em qual estado o veículo está registrado e onde será registrado após a venda.",
           "Se a transferência já começou, reúna os protocolos e as datas antes de decidir se precisa emitir uma nova autorização.",
           "Depois da assinatura, guarde o comprovante e acompanhe a conclusão no canal oficial. Assinatura, comunicação de venda e registro final são etapas distintas."
+        ]
+      },
+      {
+        "id": "onde-assinar-atpve",
+        "title": "Onde assinar a ATPV-e no Paraná sem precisar refazer o documento?",
+        "paragraphs": [
+          "Antes de assinar, confirme onde o carro está registrado, para onde vai e se o documento é o CRV antigo ou a ATPV-e. Se for ATPV-e, verifique se a operação aparece no aplicativo CNH do Brasil. O Detran-PR orienta que a opção GOV.br seja usada dentro do fluxo habilitado nesse aplicativo, não no assinador avulso.",
+          "A cartilha também descreve o uso de assinatura qualificada ICP-Brasil diretamente no PDF no procedimento admitido, assinatura eletrônica de cartório ou e-Notariado e plataformas autorizadas com integração ativa. Se a venda envolver uma empresa, não use e-CNPJ no lugar da identificação da pessoa que assina: confirme os poderes de representação e o meio admitido."
+        ],
+        "bullets": [
+          "Comprando em Curitiba um veículo registrado em outra UF? Informe origem, destino e se o documento já foi assinado ao consultar o Detran-PR.",
+          "Guardou o PDF assinado? Preserve o arquivo original e o protocolo. Evite editar ou imprimir e escanear o PDF para substituir o original.",
+          "Antes de usar outro método para a segunda assinatura, pergunte se a combinação é aceita no mesmo fluxo. Um PDF assinado por um meio não garante que o próximo passo funcione por outro."
         ]
       },
       {
@@ -429,6 +442,10 @@ export const blogPosts: BlogPost[] = [
     ],
     "faqs": [
       {
+        "q": "Posso assinar a ATPV-e no assinador comum do GOV.br?",
+        "a": "Para a ATPV-e apresentada ao Detran-PR, a opção GOV.br é aceita no fluxo habilitado dentro do aplicativo CNH do Brasil. Se a opção não estiver disponível para o seu processo, consulte na cartilha oficial os outros caminhos aceitos."
+      },
+      {
         "q": "Ainda posso imprimir a ATPV-e e reconhecer firma em cartório?",
         "a": "Não como regra geral para novos processos no Paraná. Desde 26/11/2026, o Detran-PR aceita a ATPV-e com assinatura eletrônica avançada ou qualificada. Veja as exceções do órgão para processos anteriores e certas transferências para outro estado."
       },
@@ -446,6 +463,10 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     "sources": [
+      {
+        "name": "Detran-PR: cartilha sobre assinaturas eletrônicas da ATPV-e (PDF)",
+        "url": "https://www.parana.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-11/guia_-_portaria_1.913.2026.pdf"
+      },
       {
         "name": "Detran-PR: mudança na assinatura da ATPV-e, publicada em 25/11/2026",
         "url": "https://www.detran.pr.gov.br/Noticia/Apos-atualizacao-do-Contran-Detran-PR-passa-exigir-assinatura-eletronica-nas-transferencias"
