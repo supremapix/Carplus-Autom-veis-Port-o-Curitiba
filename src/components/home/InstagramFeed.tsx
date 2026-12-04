@@ -1,7 +1,6 @@
 import { useId, useRef } from 'react';
 import { ArrowRight, Instagram, ShieldCheck } from 'lucide-react';
 import { motion, useInView, useReducedMotion } from 'motion/react';
-import './InstagramFeed.css';
 
 const PROFILE_URL = 'https://www.instagram.com/carpluscwb/';
 const EMBED_URL = 'https://www.instagram.com/carpluscwb/embed';
