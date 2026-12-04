@@ -9,6 +9,7 @@ import { WhyCarplus } from '../components/home/WhyCarplus';
 import { SellPromo } from '../components/home/SellPromo';
 import { FinancingTradePromo } from '../components/home/FinancingTradePromo';
 import { LocationSection } from '../components/home/LocationSection';
+import { InstagramFeed } from '../components/home/InstagramFeed';
 import { HomeFAQ } from '../components/home/HomeFAQ';
 import { getHomeInventory } from '../services/vehicles';
 import { Vehicle } from '../types/vehicle';
@@ -69,6 +70,8 @@ export function Home() {
 
       {/* 10. FAQ Tira-Dúvidas */}
       <HomeFAQ />
+
+      <InstagramFeed />
     </div>
   );
 }
