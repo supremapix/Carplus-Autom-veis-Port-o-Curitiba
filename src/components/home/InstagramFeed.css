@@ -1,0 +1,67 @@
+.cp-ig {
+  --cp-ig-gradient: linear-gradient(90deg,#833ab4,#c13584,#e1306c,#fd1d1d,#f77737,#fcaf45);
+  position: relative; overflow: hidden; isolation: isolate; scroll-margin-top: 96px;
+  background: #0a0a0a; border-block: 1px solid #1a1a1a; padding: 72px 16px;
+  font-family: Poppins, system-ui, sans-serif;
+}
+.cp-ig::before, .cp-ig::after { content: ''; position: absolute; inset: 0; pointer-events: none; }
+.cp-ig::before {
+  z-index: -2; transform: scale(1.02);
+  background: url('https://carplus-pixelperfect.lovable.app/__l5e/assets-v1/4faa5a2d-f35a-4625-b7e3-1f1851f41485/carplus-autos-no-portao-bg.webp') center/cover no-repeat,
+              url('/images/carplus-autos-no-portao-bg.webp') center/cover no-repeat;
+}
+.cp-ig::after {
+  z-index: -1;
+  background: linear-gradient(180deg,rgba(5,5,5,.88) 0%,rgba(10,10,10,.72) 45%,rgba(5,5,5,.92) 100%);
+  box-shadow: inset 0 0 180px 40px rgba(0,0,0,.75);
+}
+.cp-ig__light { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .35; pointer-events: none; }
+.cp-ig__light--yellow { width: 420px; height: 420px; top: -120px; left: -120px; background: #feda75; }
+.cp-ig__light--orange { width: 520px; height: 520px; bottom: -180px; right: -140px; background: #f77737; }
+.cp-ig__light--red { width: 340px; height: 340px; top: 30%; right: 20%; background: #dc2743; }
+.cp-ig__badge, .cp-ig__follow, .cp-ig__trust {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  max-width: 100%; border-radius: 999px; text-align: center;
+}
+.cp-ig__badge {
+  padding: 8px 14px; background: var(--cp-ig-gradient); color: #fff;
+  text-shadow: 0 1px 2px #210c1a;
+  box-shadow: 0 8px 20px rgba(225,48,108,.45); font: 700 11px/1.3 ui-monospace, monospace;
+  letter-spacing: .12em; text-transform: uppercase;
+}
+.cp-ig__title {
+  margin: 20px 0 0; color: #fff; text-transform: uppercase; font-size: clamp(28px,4.2vw,44px);
+  line-height: 1.05; font-weight: 900; letter-spacing: -.02em; text-shadow: 0 4px 14px #000;
+  overflow-wrap: anywhere;
+}
+.cp-ig__title span { color: #FE9C00; }
+.cp-ig__intro { margin: 16px auto 0; max-width: 640px; color: #d4d4d4; font-size: 16px; font-weight: 500; line-height: 1.55; }
+.cp-ig__card {
+  width: 100%; max-width: 520px; margin: 28px auto 0; overflow: hidden; background: #fff;
+  border: 1px solid rgba(255,255,255,.15); border-radius: 28px;
+  box-shadow: 0 40px 100px -20px rgba(0,0,0,.7), 0 0 60px rgba(225,48,108,.15);
+  transition: transform .35s ease;
+}
+.cp-ig__card iframe { display: block; width: 100%; height: 480px; border: 0; }
+.cp-ig__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin-top: 28px; }
+.cp-ig__actions svg, .cp-ig__badge svg { flex: none; }
+.cp-ig__follow {
+  min-height: 48px; padding: 12px 16px; background: var(--cp-ig-gradient); color: #fff;
+  text-shadow: 0 1px 3px #210c1a; box-shadow: 0 8px 20px rgba(225,48,108,.4);
+  font-size: 15px; font-weight: 700; line-height: 1.35; text-decoration: none;
+  transition: filter .35s ease;
+}
+.cp-ig__follow:focus-visible { outline: 3px solid #FE9C00; outline-offset: 4px; }
+.cp-ig__arrow { transition: transform .35s ease; }
+.cp-ig__trust {
+  min-height: 44px; padding: 9px 14px; background: #fff; border: 1px solid #e5e7eb;
+  color: #1f2937; font: 700 11px/1.3 ui-monospace, monospace;
+}
+.cp-ig__trust svg { color: #16a34a; }
+@media (min-width: 768px) { .cp-ig__card iframe { height: 560px; } }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cp-ig__card:hover { transform: scale(1.01); }
+  .cp-ig__follow:hover { filter: brightness(1.1); }
+  .cp-ig__follow:hover .cp-ig__arrow { transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) { .cp-ig__card, .cp-ig__follow, .cp-ig__arrow { transition: none; } }
