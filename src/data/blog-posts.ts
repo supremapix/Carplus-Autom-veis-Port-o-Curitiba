@@ -346,7 +346,7 @@ export const blogPosts: BlogPost[] = [
     "description": "Vai transferir um carro no Paraná? Saiba quando assinar a ATPV-e pelo app CNH do Brasil, quais alternativas o Detran-PR admite e o que guardar.",
     "category": "Documentação",
     "datePublished": "2026-11-08",
-    "dateModified": "2026-11-30",
+    "dateModified": "2026-12-07",
     "readingMinutes": 5,
     "answer": "Desde 26 de novembro de 2026, o Detran-PR exige assinatura eletrônica avançada ou qualificada nas ATPV-e apresentadas ao órgão. Há exceções para determinados processos anteriores e transferências interestaduais. Emitir ou assinar a autorização não conclui a transferência: acompanhe o registro até a confirmação.",
     "image": "/images/vehicles/renault-kardian-iconic-1-0-turbo-automatico-2026/01.webp",
@@ -380,7 +380,7 @@ export const blogPosts: BlogPost[] = [
         "title": "O que mudou na assinatura da ATPV-e em 26 de novembro de 2026?",
         "paragraphs": [
           "A Portaria 1.913 do Detran-PR passou a exigir assinatura eletrônica avançada ou qualificada para a ATPV-e apresentada ao órgão. Uma foto da assinatura ou o PDF impresso e assinado à mão não equivalem à assinatura eletrônica aceita. Use os canais indicados pelo Detran-PR e, se alguém assinar em nome de outra pessoa ou de uma empresa, confira a documentação de representação.",
-          "As exceções dependem do documento e da situação. O CRV físico antigo válido segue o seu próprio procedimento. Para ATPV-e já assinada, processos em andamento ou transferências entre estados, confira na cartilha a regra aplicável antes de emitir ou assinar novamente. Ao trazer um veículo de outro estado para o Paraná, a cartilha prevê situação específica para documento já assinado em papel sob procedimento anterior válido; não combine assinatura física e digital no mesmo arquivo."
+          "As exceções dependem do documento e da situação. O CRV físico antigo válido segue o seu próprio procedimento. Para ATPV-e já assinada, processos em andamento ou transferências entre estados, confira na cartilha a regra aplicável antes de emitir ou assinar novamente. A cartilha do Detran-PR esclarece que, enquanto as plataformas estaduais não puderem trocar dados entre si, a exceção do papel com firmas reconhecidas por autenticidade vale nos dois sentidos: de outro estado para o Paraná e do Paraná para outro estado. Antes de assinar, informe a origem e o destino ao órgão responsável pelo registro e confirme o procedimento da transação. Não combine assinatura física e digital no mesmo documento."
         ],
         "bullets": [
           "Antes de fechar em Curitiba, confirme em qual estado o veículo está registrado e onde será registrado após a venda.",
@@ -447,7 +447,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "Ainda posso imprimir a ATPV-e e reconhecer firma em cartório?",
-        "a": "Não como regra geral para novos processos no Paraná. Desde 26/11/2026, o Detran-PR aceita a ATPV-e com assinatura eletrônica avançada ou qualificada. Veja as exceções do órgão para processos anteriores e certas transferências para outro estado."
+        "a": "Não como regra geral para novos processos no Paraná. Desde 26/11/2026, o Detran-PR aceita a ATPV-e com assinatura eletrônica avançada ou qualificada. Confira as exceções para processos anteriores e para transferências entre o Paraná e outros estados, tanto de entrada quanto de saída, quando as plataformas não puderem trocar dados entre si."
       },
       {
         "q": "Emitir a ATPV-e conclui a transferência?",
@@ -463,6 +463,10 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     "sources": [
+      {
+        "name": "Detran-PR: orientações atualizadas e exceções para transferências entre estados",
+        "url": "https://www.detran.pr.gov.br/Noticia/Detran-PR-divulga-cartilha-que-orienta-sobre-assinaturas-eletronicas-nas-transferencias-de"
+      },
       {
         "name": "Detran-PR: cartilha sobre assinaturas eletrônicas da ATPV-e (PDF)",
         "url": "https://www.parana.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-11/guia_-_portaria_1.913.2026.pdf"
