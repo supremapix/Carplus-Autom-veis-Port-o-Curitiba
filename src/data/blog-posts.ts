@@ -701,5 +701,225 @@ export const blogPosts: BlogPost[] = [
       "documentos-transferencia-veiculo-parana",
       "financiamento-entrada-cet-custo-total"
     ]
-  }
+  },
+{
+  "slug": "carro-automatico-ou-manual-curitiba",
+  "title": "Carro automático ou manual: qual escolher para rodar em Curitiba",
+  "description": "Automático ou manual? Compare conforto no trânsito, consumo, manutenção e revenda para escolher o câmbio certo para sua rotina em Curitiba e região.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "readingMinutes": 5,
+  "answer": "Para quem enfrenta trânsito diário em Curitiba, o câmbio automático costuma entregar mais conforto e menos desgaste do motorista. O manual pode custar menos na compra e na manutenção em muitos modelos, mas exige mais do condutor em congestionamentos e ladeiras. A escolha certa depende da sua rotina, do orçamento total e do estado do exemplar avaliado.",
+  "image": "/images/editorial/carro-automatico-ou-manual-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, com veículos seminovos em exposição",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Trânsito de Curitiba",
+    "Conforto x custo",
+    "Manutenção"
+  ],
+  "sections": [
+    {
+      "id": "rotina",
+      "title": "1. Comece pela sua rotina, não pela preferência dos outros",
+      "paragraphs": [
+        "Se o seu trajeto passa todos os dias por vias movimentadas de Curitiba, com paradas frequentes e retomadas em ladeira, o automático reduz o esforço de trocar de marcha e segurar o carro na embreagem. Para quem roda mais em estrada ou em horários livres, essa vantagem pesa menos.",
+        "Anote quantos quilômetros você faz por semana, quanto desse percurso é urbano e quantas pessoas vão dirigir o carro. Se mais de um motorista usa o veículo e nem todos têm prática com embreagem, o automático também simplifica a convivência."
+      ]
+    },
+    {
+      "id": "consumo",
+      "title": "2. Consumo: compare a versão exata, não o câmbio no abstrato",
+      "paragraphs": [
+        "Não existe uma regra única de que manual sempre consome menos. Câmbios automáticos modernos, CVT e automatizados de dupla embreagem têm comportamentos diferentes, e o resultado depende do conjunto motor e câmbio de cada versão.",
+        "A comparação correta usa a tabela do Programa Brasileiro de Etiquetagem Veicular do Inmetro para a versão exata, no mesmo combustível e no mesmo tipo de trajeto. Depois, ajuste a expectativa pelo estado do carro usado: manutenção em dia e pneus calibrados fazem diferença no uso real."
+      ]
+    },
+    {
+      "id": "manutencao",
+      "title": "3. Manutenção e reparos: onde cada câmbio pede atenção",
+      "paragraphs": [
+        "No manual, embreagem e atuadores são itens de desgaste conhecidos; o custo varia conforme o modelo e o acesso às peças. No automático, a troca do fluido e dos filtros nos prazos do manual do proprietário é decisiva para a durabilidade, e reparos internos tendem a exigir oficina especializada.",
+        "Ao avaliar um seminovo, pergunte pelo histórico de manutenção do câmbio. No test-drive, observe trancos, demora nas trocas, ruídos e patinação. Qualquer sintoma merece avaliação técnica antes da compra, seja qual for o câmbio."
+      ],
+      "bullets": [
+        "Peça notas ou registros de troca de fluido do câmbio automático, quando aplicável.",
+        "No manual, sinta o ponto da embreagem e ouça ruídos ao engatar as marchas.",
+        "Desconfie de câmbio que só funciona bem depois de quente ou que apresenta trancos repetidos."
+      ]
+    },
+    {
+      "id": "revenda",
+      "title": "4. Preço de compra e revenda em Curitiba",
+      "paragraphs": [
+        "Em muitos segmentos, versões automáticas têm procura maior e podem ser mais fáceis de revender, enquanto manuais podem aparecer com preço de entrada menor. Isso varia por modelo, ano e estado de conservação, então compare anúncios equivalentes e a referência da tabela Fipe da versão exata.",
+        "Não decida só pelo preço anunciado: some seguro, manutenção prevista e o custo de deixar o carro do seu jeito. Um exemplar bem cuidado, com histórico comprovável, vale mais que uma diferença pequena de câmbio no papel."
+      ]
+    },
+    {
+      "id": "decisao",
+      "title": "5. Um roteiro simples para decidir na visita",
+      "paragraphs": [
+        "Faça o test-drive em trajeto parecido com o seu: trânsito, ladeira, estacionamento e um trecho mais livre. No Portão e nos bairros vizinhos dá para simular bem o uso urbano de Curitiba em poucos minutos.",
+        "Se os dois câmbios atenderem, escolha pelo estado geral do carro e pelo orçamento total. A Carplus Autos fica na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, e a equipe pode mostrar as opções do estoque atual para você comparar pessoalmente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Carro automático gasta mais combustível que o manual?",
+      "a": "Depende da versão. Compare na tabela do Inmetro a mesma motorização e o mesmo combustível, separando trajeto urbano e rodoviário, e considere o estado do exemplar usado."
+    },
+    {
+      "q": "Automático é melhor para quem dirige em Curitiba todos os dias?",
+      "a": "Para trânsito frequente e ladeiras, o automático costuma ser mais confortável. Se o uso é mais rodoviário ou esporádico, o manual pode atender bem e custar menos."
+    },
+    {
+      "q": "A manutenção do câmbio automático é sempre mais cara?",
+      "a": "Não necessariamente no dia a dia, mas reparos internos tendem a ser mais complexos. O histórico de troca de fluido e o comportamento no test-drive são os melhores sinais."
+    },
+    {
+      "q": "Qual câmbio revende melhor?",
+      "a": "Varia por modelo e ano. Em muitos segmentos o automático tem mais procura; compare anúncios equivalentes e a tabela Fipe da versão exata antes de concluir."
+    },
+    {
+      "q": "Posso testar os dois na Carplus Autos?",
+      "a": "Sim, conforme o estoque atual. A loja fica na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Fipe: como interpretar o preço médio de veículos",
+      "url": "https://www.fipe.org.br/pt-br/indices/veiculos"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "consumo-carro-usado-cidade-estrada",
+    "checklist-comprar-carro-usado-curitiba",
+    "financiamento-entrada-cet-custo-total"
+  ]
+},
+{
+  "slug": "vistoria-cautelar-carro-usado-curitiba",
+  "title": "Vistoria cautelar na compra de carro usado: o que ela mostra",
+  "description": "Entenda o que a vistoria cautelar verifica em um carro usado, o que ela não garante e como usar o laudo para comprar com segurança em Curitiba.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "readingMinutes": 5,
+  "answer": "A vistoria cautelar examina a estrutura, a identificação e o histórico aparente do veículo para apontar sinais de colisão, reparos, adulterações e restrições. Ela não substitui a avaliação mecânica nem garante o futuro do carro: é uma camada de verificação que, somada à documentação e ao test-drive, reduz o risco de comprar um problema escondido.",
+  "image": "/images/editorial/vistoria-cautelar-carro-usado-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, loja de compra e venda de veículos",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Estrutura e identificação",
+    "Laudo antes da compra",
+    "Menos risco"
+  ],
+  "sections": [
+    {
+      "id": "o-que-verifica",
+      "title": "1. O que a vistoria cautelar verifica",
+      "paragraphs": [
+        "A vistoria cautelar compara os pontos de identificação do veículo, como chassi, motor e etiquetas, com os documentos, e examina a estrutura em busca de sinais de colisão, soldas, repinturas e trocas de peças. Também pode apontar indícios de passagem por leilão, sinistro ou restrições, conforme a base consultada pela empresa vistoriadora.",
+        "O resultado costuma vir em laudo com fotos e apontamentos por item. Leia o laudo inteiro, não só a conclusão: um reparo estético bem feito é diferente de um dano estrutural, e o documento ajuda a separar uma coisa da outra."
+      ]
+    },
+    {
+      "id": "limites",
+      "title": "2. O que ela não garante",
+      "paragraphs": [
+        "A cautelar não é uma revisão mecânica completa. Motor, câmbio, suspensão e eletrônica precisam de avaliação própria, idealmente com test-drive e, quando houver dúvida, mecânico de confiança. Também não prevê defeitos futuros nem substitui a conferência da documentação no Detran-PR.",
+        "Trate o laudo como uma fotografia técnica do momento da inspeção. Se o carro rodou muito depois da vistoria ou passou por reparos, o laudo antigo perde valor e uma nova verificação faz sentido."
+      ]
+    },
+    {
+      "id": "quando-pedir",
+      "title": "3. Quando vale pedir antes de fechar",
+      "paragraphs": [
+        "Vale especialmente em carros de maior valor, veículos com histórico pouco claro, preços muito abaixo dos equivalentes e compras entre particulares. Em Curitiba e região, onde há muita oferta de seminovos, a cautelar ajuda a comparar exemplares com critério, não só pela aparência.",
+        "Combine antes quem paga a vistoria e onde ela será feita. Uma empresa independente, sem vínculo com o vendedor, tende a gerar um laudo mais neutro para a sua decisão."
+      ],
+      "bullets": [
+        "Confira se o laudo traz fotos, data, placa e identificação do veículo vistoriado.",
+        "Pergunte quais bases foram consultadas para restrições, leilão e sinistro.",
+        "Guarde o laudo junto aos documentos da compra para referência futura."
+      ]
+    },
+    {
+      "id": "depois-do-laudo",
+      "title": "4. Como usar o laudo na negociação",
+      "paragraphs": [
+        "Apontamentos no laudo não significam automaticamente que o carro deve ser descartado. Um para-choque repintado pode ser apenas estético; já sinais estruturais, identificação divergente ou restrição ativa pedem cautela redobrada e, em geral, outro exemplar.",
+        "Use os apontamentos para ajustar a conversa sobre preço e sobre o que será corrigido antes da entrega. Registre por escrito o que foi combinado, junto com as etapas de transferência e comunicação de venda."
+      ]
+    },
+    {
+      "id": "na-carplus",
+      "title": "5. Comprando com verificação em Curitiba",
+      "paragraphs": [
+        "Na Carplus Autos, no Portão, você pode conhecer o estoque atual, fazer test-drive e tirar dúvidas sobre documentação e transferência no Paraná antes de decidir. A loja fica na Av. Pres. Arthur da Silva Bernardes, 1323, em Curitiba.",
+        "Se quiser, combine pelo WhatsApp (41) 98874-0258 a visita e pergunte sobre a procedência e as verificações disponíveis para o veículo que você está avaliando. Informação clara antes da assinatura é o que transforma uma boa oferta em uma boa compra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Vistoria cautelar e avaliação mecânica são a mesma coisa?",
+      "a": "Não. A cautelar foca estrutura, identificação e histórico aparente. A avaliação mecânica examina motor, câmbio, suspensão e outros sistemas. As duas se complementam."
+    },
+    {
+      "q": "Um laudo aprovado garante que o carro nunca bateu?",
+      "a": "Não garante. Ele registra os sinais encontrados na inspeção e nas bases consultadas. Reparos bem executados podem não deixar vestígios detectáveis."
+    },
+    {
+      "q": "Quem deve pagar a vistoria cautelar?",
+      "a": "É uma combinação entre comprador e vendedor. O importante é definir antes, escolher empresa independente e receber o laudo completo com fotos."
+    },
+    {
+      "q": "Laudo antigo ainda vale?",
+      "a": "Vale como referência histórica, mas perde força se o carro rodou ou foi reparado depois. Para decidir a compra, prefira vistoria recente do exemplar atual."
+    },
+    {
+      "q": "Onde fica a Carplus Autos em Curitiba?",
+      "a": "Na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, Curitiba/PR. O WhatsApp da loja é (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Detran-PR: serviços de veículo e transferência",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    },
+    {
+      "name": "Senatran: serviços e informações do veículo",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito"
+    }
+  ],
+  "cta": {
+    "label": "Conversar com a loja",
+    "href": "/contato"
+  },
+  "relatedSlugs": [
+    "checklist-comprar-carro-usado-curitiba",
+    "documentos-transferencia-veiculo-parana",
+    "troca-venda-direta-consignacao"
+  ]
+}
 ];

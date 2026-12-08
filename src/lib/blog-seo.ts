@@ -32,5 +32,6 @@ export function buildBlogArticleJsonLd(post: BlogPost) {
       citation: post.sources.map(source => source.url),
     },
     buildBreadcrumbJsonLd([{ name: 'Início', url: `${SITE_URL}/` }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: post.title, url: blogUrl(post) }]),
+    { '@context': 'https://schema.org', '@type': 'FAQPage', '@id': `${blogUrl(post)}#faq`, mainEntity: post.faqs.map(faq => ({ '@type': 'Question', name: faq.q, acceptedAnswer: { '@type': 'Answer', text: faq.a } })) },
   ];
 }
