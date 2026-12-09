@@ -32,6 +32,7 @@ export function buildBlogArticleJsonLd(post: BlogPost) {
       citation: post.sources.map(source => source.url),
     },
     buildBreadcrumbJsonLd([{ name: 'Início', url: `${SITE_URL}/` }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: post.title, url: blogUrl(post) }]),
+    ...(post.videos || []).map(video => ({ '@context': 'https://schema.org', '@type': 'VideoObject', name: video.title, description: post.description, thumbnailUrl: [`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`], uploadDate: `${post.dateModified}T09:00:00-03:00`, embedUrl: `https://www.youtube-nocookie.com/embed/${video.id}`, contentUrl: `https://www.youtube.com/watch?v=${video.id}`, publisher })),
     { '@context': 'https://schema.org', '@type': 'FAQPage', '@id': `${blogUrl(post)}#faq`, mainEntity: post.faqs.map(faq => ({ '@type': 'Question', name: faq.q, acceptedAnswer: { '@type': 'Answer', text: faq.a } })) },
   ];
 }

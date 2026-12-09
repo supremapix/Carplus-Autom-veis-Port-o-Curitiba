@@ -17,6 +17,7 @@ export type BlogPost = {
   sources: Array<{ name: string; url: string }>;
   cta: { label: string; href: string };
   relatedSlugs: string[];
+  videos?: Array<{ id: string; title: string }>;
 };
 
 export const blogPosts: BlogPost[] = [
@@ -818,7 +819,7 @@ export const blogPosts: BlogPost[] = [
   "description": "Entenda o que a vistoria cautelar verifica em um carro usado, o que ela não garante e como usar o laudo para comprar com segurança em Curitiba.",
   "category": "Compra consciente",
   "datePublished": "2026-12-08",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-09",
   "readingMinutes": 5,
   "answer": "A vistoria cautelar examina a estrutura, a identificação e o histórico aparente do veículo para apontar sinais de colisão, reparos, adulterações e restrições. Ela não substitui a avaliação mecânica nem garante o futuro do carro: é uma camada de verificação que, somada à documentação e ao test-drive, reduz o risco de comprar um problema escondido.",
   "image": "/images/editorial/vistoria-cautelar-carro-usado-curitiba.svg",
@@ -920,6 +921,232 @@ export const blogPosts: BlogPost[] = [
     "checklist-comprar-carro-usado-curitiba",
     "documentos-transferencia-veiculo-parana",
     "troca-venda-direta-consignacao"
+  ],
+  "videos": [
+    { "id": "Yj18TOV_Row", "title": "Vai comprar ou revender um carro? Veja por que fazer uma vistoria cautelar" },
+    { "id": "33uIPlqWy_U", "title": "Vistoria veicular: o que é analisado nos laudos de documentação, pintura e estrutura?" }
+  ]
+},
+{
+  "slug": "ipva-2027-parana-calendario-aliquota",
+  "title": "IPVA 2027 no Paraná: calendário por placa, alíquota e desconto à vista",
+  "description": "A Sefa divulgou o calendário do IPVA 2027 no Paraná: vencimentos de 12 a 18 de janeiro, alíquota de 1,9%, desconto de 6% à vista e parcelamento em até 5 cotas.",
+  "category": "Documentação e custos",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "readingMinutes": 5,
+  "answer": "No Paraná, o IPVA 2027 vence entre 12 e 18 de janeiro de 2027, conforme o final da placa, com alíquota de 1,9% sobre o valor venal para automóveis. Quem paga à vista tem desconto de 6%; quem parcela paga em até 5 cotas de janeiro a maio, sem o desconto. As guias são emitidas a partir de janeiro pelo Portal do IPVA, sem envio pelos Correios.",
+  "image": "/images/editorial/ipva-2027-parana-calendario.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, com veículos seminovos em exposição",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "IPVA 2027 PR",
+    "1,9% + 6% à vista",
+    "12 a 18 de janeiro"
+  ],
+  "sections": [
+    {
+      "id": "calendario",
+      "title": "1. Calendário do IPVA 2027 por final de placa",
+      "paragraphs": [
+        "A Secretaria de Estado da Fazenda (Sefa) fixou os vencimentos da parcela única ou da primeira cota entre 12 e 18 de janeiro de 2027. Final de placa 1 e 2 vence em 12 de janeiro; 3 e 4 em 13 de janeiro; 5 e 6 em 14 de janeiro; 7 e 8 em 15 de janeiro; e 9 e 0 em 18 de janeiro.",
+        "No parcelamento, as demais cotas seguem o mesmo final de placa entre fevereiro e maio. Por exemplo, placas finais 1 e 2 pagam em 12/01, 12/02, 12/03, 12/04 e 12/05, enquanto placas finais 9 e 0 pagam em 18/01, 18/02, 18/03, 16/04 e 18/05. Confira sempre o calendário oficial antes de pagar, pois é ele que vale para o seu veículo."
+      ]
+    },
+    {
+      "id": "aliquota",
+      "title": "2. Alíquota de 1,9% e desconto de 6% à vista",
+      "paragraphs": [
+        "O Paraná mantém a alíquota de 1,9% sobre o valor venal para automóveis, caminhonetes, camionetas, utilitários e motocicletas acima de 170 cilindradas, entre outros veículos. Motocicletas de até 170 cilindradas continuam isentas, e ônibus, caminhões, veículos de aluguel ou movidos a GNV são tributados em 1%, conforme as regras da Sefa.",
+        "Quem optar pela cota única em janeiro tem desconto de 6% sobre o total. No parcelamento em até cinco cotas, de janeiro a maio, esse desconto não se aplica. Para quem está comparando carros seminovos em Curitiba, vale estimar o IPVA pelo valor venal da versão avaliada: é um custo anual previsível que entra na conta junto com seguro, combustível e manutenção."
+      ]
+    },
+    {
+      "id": "como-pagar",
+      "title": "3. Como emitir a guia sem cair em golpe",
+      "paragraphs": [
+        "As guias do IPVA no Paraná não são enviadas pelos Correios. A emissão é feita a partir de janeiro pelo Portal do IPVA, com pagamento inclusive via Pix, pelo aplicativo Serviços Rápidos da Receita Estadual ou informando o Renavam nos canais dos bancos credenciados indicados pela Sefa.",
+        "A recomendação oficial é acessar diretamente os canais do governo, conferindo se o endereço termina em pr.gov.br, e verificar o destinatário do pagamento: deve constar Governo do Paraná, Secretaria de Estado da Fazenda. Evite links recebidos por e-mail ou mensagem e sites impulsionados que imitam o portal oficial."
+      ]
+    },
+    {
+      "id": "comprando-usado",
+      "title": "4. Comprando um usado: confira o IPVA antes de fechar",
+      "paragraphs": [
+        "Na compra de um seminovo, pergunte como está o IPVA do exercício e dos anos anteriores e confira a situação do veículo nos canais oficiais antes de assinar. Débitos em aberto podem travar o licenciamento e a transferência, e o combinado sobre quem paga o imposto do ano deve ficar registrado por escrito.",
+        "Se a compra acontece perto da virada do ano, inclua o IPVA de janeiro no seu planejamento: quem compra em dezembro já precisa reservar o valor da cota única com desconto ou das parcelas. Na Carplus Autos, no Portão, você pode tirar dúvidas sobre documentação e transferência no Paraná ao avaliar um veículo do estoque atual."
+      ],
+      "bullets": [
+        "Anote o final da placa e a data de vencimento correspondente.",
+        "Decida entre cota única com 6% de desconto e parcelamento em até 5 cotas.",
+        "Emita a guia só em canal oficial pr.gov.br e confira o destinatário do Pix.",
+        "Na compra de usado, registre por escrito quem assume o IPVA do exercício."
+      ]
+    },
+    {
+      "id": "planejamento",
+      "title": "5. Um custo anual para entrar no orçamento do carro",
+      "paragraphs": [
+        "O IPVA é só uma parte do custo de ter um carro em Curitiba. Some a ele licenciamento, seguro, combustível, manutenção preventiva e eventuais reparos para comparar dois modelos com justiça. Um carro um pouco mais caro na compra, mas com valor venal e manutenção menores, pode custar menos ao longo dos anos.",
+        "A Carplus Autos fica na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba. Pelo WhatsApp (41) 98874-0258 você confirma o estoque atual e combina uma visita para comparar as opções pessoalmente, já com o orçamento anual em mente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quando vence o IPVA 2027 no Paraná?",
+      "a": "Entre 12 e 18 de janeiro de 2027, conforme o final da placa: 1 e 2 no dia 12; 3 e 4 no dia 13; 5 e 6 no dia 14; 7 e 8 no dia 15; 9 e 0 no dia 18."
+    },
+    {
+      "q": "Qual é a alíquota do IPVA 2027 para automóveis no Paraná?",
+      "a": "1,9% sobre o valor venal, segundo a Secretaria de Estado da Fazenda. Veículos de aluguel, ônibus, caminhões e movidos a GNV pagam 1%, e motos de até 170 cilindradas são isentas."
+    },
+    {
+      "q": "O desconto à vista continua em 2027?",
+      "a": "Sim. Quem paga a cota única em janeiro tem desconto de 6%. No parcelamento em até cinco cotas, de janeiro a maio, o desconto não se aplica."
+    },
+    {
+      "q": "A guia do IPVA chega pelos Correios?",
+      "a": "Não. A guia é emitida pelo Portal do IPVA, pelo aplicativo Serviços Rápidos da Receita Estadual ou pelos canais dos bancos credenciados, a partir de janeiro."
+    },
+    {
+      "q": "Vou comprar um usado agora: quem paga o IPVA de janeiro?",
+      "a": "É um combinado entre comprador e vendedor, que deve ficar registrado por escrito. Confira débitos em aberto nos canais oficiais e inclua o imposto no seu planejamento de compra."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Secretaria da Fazenda do Paraná: calendário de vencimentos do IPVA 2027",
+      "url": "https://www.fazenda.pr.gov.br/Noticia/Estado-divulga-calendario-de-vencimentos-do-IPVA-2027-confira-datas"
+    },
+    {
+      "name": "Detran-PR: serviços de veículo e transferência",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "documentos-transferencia-veiculo-parana",
+    "financiamento-entrada-cet-custo-total",
+    "checklist-comprar-carro-usado-curitiba"
+  ]
+},
+{
+  "slug": "suv-ou-hatch-familia-curitiba",
+  "title": "SUV ou hatch para a família: como escolher em Curitiba",
+  "description": "SUV ou hatch? Compare espaço, porta-malas, consumo, custo de manutenção e uso urbano para escolher o carro certo para a sua família em Curitiba.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "readingMinutes": 5,
+  "answer": "Para famílias que viajam com frequência, levam cadeirinha e bagagem e encaram estradas da região, o SUV costuma entregar mais espaço e posição de dirigir elevada. Para quem roda sobretudo em Curitiba, estaciona em vagas apertadas e quer custo menor de compra e manutenção, um hatch espaçoso pode resolver melhor. A decisão certa compara o uso real da sua família, não só o tamanho do carro.",
+  "image": "/images/editorial/suv-ou-hatch-familia-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, loja de compra e venda de veículos",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Espaço da família",
+    "Porta-malas",
+    "Custo total"
+  ],
+  "sections": [
+    {
+      "id": "uso-real",
+      "title": "1. Comece pelo uso real da família",
+      "paragraphs": [
+        "Anote uma semana típica: quantas pessoas vão no carro, se há cadeirinha ou bebê conforto, quantas vezes o porta-malas enche de verdade e quantos quilômetros são urbanos em Curitiba contra rodoviários na região metropolitana. É esse retrato que decide entre SUV e hatch, não a foto do anúncio.",
+        "Famílias que fazem compras grandes, viajam para o litoral ou para o interior e levam carrinho de bebê tendem a sentir falta de porta-malas num hatch compacto. Já quem usa o carro para trabalho e escola, com vagas apertadas no Centro e em outros bairros, pode achar um SUV grande mais difícil de estacionar e manobrar no dia a dia."
+      ]
+    },
+    {
+      "id": "espaco",
+      "title": "2. Espaço interno e porta-malas: meça, não imagine",
+      "paragraphs": [
+        "Leve a cadeirinha e, se possível, o carrinho de bebê na visita. Instale a cadeirinha no banco traseiro e sente na frente para conferir o espaço para as pernas de quem dirige. No porta-malas, teste a abertura e a altura de carregamento: um SUV alto pode cansar quem coloca peso com frequência, enquanto um hatch com boca larga pode surpreender.",
+        "Observe também o acesso ao banco traseiro, a largura para três ocupantes e os pontos de fixação Isofix quando a família usa cadeirinha. Espaço útil é o que cabe com todo mundo sentado, não o número isolado da ficha técnica."
+      ]
+    },
+    {
+      "id": "custos",
+      "title": "3. Consumo, pneus e manutenção no custo total",
+      "paragraphs": [
+        "SUVs tendem a ser mais pesados e a usar pneus maiores, o que pode elevar consumo e custo de troca de pneus em relação a um hatch equivalente. Mas a comparação correta é entre versões exatas: consulte a tabela do Programa Brasileiro de Etiquetagem Veicular do Inmetro para o mesmo combustível e o mesmo trajeto, e pergunte o preço e a medida dos pneus de cada opção.",
+        "Some ainda seguro, IPVA pelo valor venal e manutenção prevista. Em muitos casos, um hatch mais novo e bem cuidado entrega mais segurança e menos dor de cabeça que um SUV mais antigo pelo mesmo orçamento. O estado do exemplar continua valendo mais que a categoria."
+      ]
+    },
+    {
+      "id": "dirigibilidade",
+      "title": "4. Posição de dirigir, visibilidade e segurança",
+      "paragraphs": [
+        "A posição elevada do SUV ajuda a enxergar o trânsito e pode dar sensação de segurança, mas o centro de gravidade mais alto pede mais cuidado em curvas e manobras rápidas. O hatch costuma ser mais ágil em ruas estreitas e mais fácil de estacionar em vagas de shopping e de condomínio em Curitiba.",
+        "Nos dois casos, confira os itens de segurança da versão exata: airbags, freios ABS, controle de estabilidade e fixações para cadeirinha variam conforme ano e versão. Não presuma que todo SUV é mais seguro que todo hatch: compare o equipamento real dos carros que você está avaliando."
+      ],
+      "bullets": [
+        "Teste a cadeirinha instalada e o espaço de quem vai na frente.",
+        "Confira a medida e o preço dos pneus antes de decidir.",
+        "Compare consumo na tabela do Inmetro, versão contra versão.",
+        "Faça test-drive com a família e com o porta-malas carregado como no uso real."
+      ]
+    },
+    {
+      "id": "decisao",
+      "title": "5. Decida na visita, com a família junto",
+      "paragraphs": [
+        "O melhor test-drive para essa dúvida é com quem vai usar o carro: sente todo mundo, instale a cadeirinha, simule a compra do mercado e rode por um trajeto parecido com o da sua rotina, incluindo estacionamento. No Portão e nos bairros vizinhos dá para reproduzir bem o uso urbano de Curitiba.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, você compara as opções do estoque atual lado a lado. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258 e combine a visita com a família."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "SUV é sempre melhor para família com criança?",
+      "a": "Não necessariamente. O SUV ajuda em espaço e porta-malas, mas um hatch espaçoso pode atender bem com custo menor. Teste a cadeirinha instalada e o porta-malas com os itens reais da família."
+    },
+    {
+      "q": "SUV gasta mais combustível que hatch?",
+      "a": "Em geral, SUVs são mais pesados e podem consumir mais, mas a comparação correta é entre versões exatas na tabela do Inmetro, no mesmo combustível e trajeto."
+    },
+    {
+      "q": "O que pesa mais no custo: SUV ou hatch?",
+      "a": "Além do preço de compra, some pneus, seguro, IPVA pelo valor venal, consumo e manutenção. Pneus maiores e valor venal mais alto costumam encarecer o SUV equivalente."
+    },
+    {
+      "q": "Hatch serve para viajar com a família?",
+      "a": "Serve, se o porta-malas comportar a bagagem de vocês e o banco traseiro acomodar todo mundo com conforto. Simule a viagem na visita, com cadeirinha e malas."
+    },
+    {
+      "q": "Posso comparar SUV e hatch na Carplus Autos?",
+      "a": "Sim, conforme o estoque atual. A loja fica na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba. Confirme pelo WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Fipe: como interpretar o preço médio de veículos",
+      "url": "https://www.fipe.org.br/pt-br/indices/veiculos"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "carro-automatico-ou-manual-curitiba",
+    "consumo-carro-usado-cidade-estrada",
+    "checklist-comprar-carro-usado-curitiba"
   ]
 }
 ];
