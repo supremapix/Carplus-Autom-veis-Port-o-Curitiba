@@ -819,7 +819,7 @@ export const blogPosts: BlogPost[] = [
   "description": "Entenda o que a vistoria cautelar verifica em um carro usado, o que ela não garante e como usar o laudo para comprar com segurança em Curitiba.",
   "category": "Compra consciente",
   "datePublished": "2026-12-08",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-11",
   "readingMinutes": 5,
   "answer": "A vistoria cautelar examina a estrutura, a identificação e o histórico aparente do veículo para apontar sinais de colisão, reparos, adulterações e restrições. Ela não substitui a avaliação mecânica nem garante o futuro do carro: é uma camada de verificação que, somada à documentação e ao test-drive, reduz o risco de comprar um problema escondido.",
   "image": "/images/editorial/vistoria-cautelar-carro-usado-curitiba.svg",
@@ -924,7 +924,8 @@ export const blogPosts: BlogPost[] = [
   ],
   "videos": [
     { "id": "Yj18TOV_Row", "title": "Vai comprar ou revender um carro? Veja por que fazer uma vistoria cautelar" },
-    { "id": "33uIPlqWy_U", "title": "Vistoria veicular: o que é analisado nos laudos de documentação, pintura e estrutura?" }
+    { "id": "33uIPlqWy_U", "title": "Vistoria veicular: o que é analisado nos laudos de documentação, pintura e estrutura?" },
+    { "id": "uGf3nN0aVBg", "title": "A importância da Vistoria Cautelar da parte mecânica | Carplus" }
   ]
 },
 {
@@ -1147,6 +1148,250 @@ export const blogPosts: BlogPost[] = [
     "carro-automatico-ou-manual-curitiba",
     "consumo-carro-usado-cidade-estrada",
     "checklist-comprar-carro-usado-curitiba"
+  ]
+},
+{
+  "slug": "primeiro-carro-trabalhar-aplicativo-curitiba",
+  "title": "Primeiro carro para trabalhar com aplicativo em Curitiba: como escolher",
+  "description": "Vai comprar o primeiro carro para rodar com aplicativo em Curitiba? Veja como calcular custo por quilômetro, consumo, manutenção, seguro e reserva antes de fechar.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "readingMinutes": 6,
+  "answer": "Para trabalhar com aplicativo em Curitiba, o melhor primeiro carro não é o mais barato do anúncio: é o que combina consumo baixo na cidade, manutenção simples e previsível, peças fáceis de encontrar e parcela que cabe mesmo nos meses fracos. Antes de fechar, calcule o custo por quilômetro somando combustível, pneus, revisões, seguro, IPVA e uma reserva para imprevistos, e confira se o veículo atende às exigências atuais da plataforma em que você vai rodar.",
+  "image": "/images/editorial/primeiro-carro-trabalhar-aplicativo-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, com veículos seminovos em exposição",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Custo por km",
+    "Consumo na cidade",
+    "Reserva p/ imprevistos"
+  ],
+  "sections": [
+    {
+      "id": "exigencias",
+      "title": "1. Confira as exigências da plataforma antes de escolher o carro",
+      "paragraphs": [
+        "Cada aplicativo define suas próprias regras de ano, categoria, portas, ar-condicionado e documentação do motorista e do veículo, e essas regras mudam com o tempo. Antes de apaixonar por um modelo, abra a página oficial da plataforma em que você pretende rodar em Curitiba e anote o que ela exige hoje para a categoria que você quer atender.",
+        "Também verifique a sua habilitação: para exercer atividade remunerada ao volante, a CNH precisa ter a observação de exercício de atividade remunerada, o chamado EAR, obtida pelos canais oficiais do Detran. Resolver isso antes da compra evita comprar o carro e ficar semanas sem poder trabalhar com ele."
+      ]
+    },
+    {
+      "id": "custo-km",
+      "title": "2. Calcule o custo por quilômetro, não só a parcela",
+      "paragraphs": [
+        "Quem roda com aplicativo transforma o carro em ferramenta de trabalho, então a conta certa é o custo por quilômetro. Some o combustível do mês, a troca de óleo e filtros, o desgaste dos pneus, o seguro, o IPVA dividido por doze e uma reserva mensal para freios, suspensão e imprevistos. Divida pelo total de quilômetros que você pretende rodar e compare esse número entre os modelos avaliados.",
+        "Um carro um pouco mais caro na compra, mas econômico e com manutenção barata, costuma deixar mais dinheiro no bolso no fim do mês do que o mais barato do anúncio com consumo alto. Faça a simulação com a quilometragem realista da sua rotina em Curitiba e na região metropolitana, incluindo os quilômetros rodados sem passageiro."
+      ]
+    },
+    {
+      "id": "consumo",
+      "title": "3. Consumo na cidade é o que manda no resultado",
+      "paragraphs": [
+        "A maior parte das corridas acontece em trânsito urbano, com semáforos, paradas e ar-condicionado ligado. Por isso, compare os candidatos pela coluna de consumo urbano da tabela do Programa Brasileiro de Etiquetagem Veicular do Inmetro, sempre na mesma versão, motorização, câmbio e combustível do carro que você está avaliando.",
+        "Lembre que o número da tabela é uma referência de ensaio padronizado: o consumo real varia com o trânsito no Centro, no Portão e nos outros bairros, com a carga e com o estado de manutenção do exemplar. Pneus calibrados, velas e filtros em dia e direção suave ajudam a aproximar o seu resultado do número de referência."
+      ]
+    },
+    {
+      "id": "manutencao",
+      "title": "4. Manutenção simples e peça fácil valem dinheiro",
+      "paragraphs": [
+        "Carro parado na oficina é dia sem faturar. Prefira modelos com rede de peças ampla, mecânica conhecida e revisões com preço previsível. Pergunte o preço e a medida dos pneus, o custo da revisão completa e a disponibilidade de itens de desgaste como pastilhas, amortecedores e embreagem antes de decidir.",
+        "Na visita, confira o histórico de manutenção do exemplar, o estado dos pneus e dos freios e faça uma vistoria cautelar para conhecer a procedência e a estrutura do veículo. Um seminovo bem cuidado, com revisões em dia, tende a render mais que um carro mais novo, porém negligenciado."
+      ],
+      "bullets": [
+        "Anote as exigências atuais da plataforma e confira o EAR na sua CNH.",
+        "Simule o custo por quilômetro com a sua quilometragem mensal realista.",
+        "Compare o consumo urbano na tabela do Inmetro, versão contra versão.",
+        "Pergunte preço de pneus e revisão antes de fechar negócio.",
+        "Guarde uma reserva mensal para manutenção e meses de menor demanda."
+      ]
+    },
+    {
+      "id": "financiamento",
+      "title": "5. Parcela que cabe nos meses fracos",
+      "paragraphs": [
+        "Se a compra for financiada, compare o Custo Efetivo Total das propostas, e não apenas o valor da parcela: entrada, prazo, juros, seguros e taxas mudam o total pago. E dimensione a parcela pensando nos meses de menor demanda, não no melhor mês do ano, porque a parcela vence todo mês, com ou sem corrida.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você compara as opções do estoque atual e tira dúvidas sobre financiamento, troca e documentação. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258 e combine a visita já com a sua planilha de custo por quilômetro em mãos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual é o melhor primeiro carro para trabalhar com aplicativo?",
+      "a": "O que combina consumo urbano baixo, manutenção simples e previsível, peças fáceis e parcela compatível com os meses fracos. Compare os candidatos pelo custo por quilômetro, não só pelo preço do anúncio."
+    },
+    {
+      "q": "Preciso de algo especial na CNH para rodar com aplicativo?",
+      "a": "Para atividade remunerada ao volante, a CNH precisa da observação EAR (exercício de atividade remunerada), obtida pelos canais oficiais do Detran. Confira também as exigências atuais de cada plataforma."
+    },
+    {
+      "q": "Como calculo o custo por quilômetro do carro?",
+      "a": "Some combustível, revisões, pneus, seguro, IPVA mensalizado e uma reserva para imprevistos, e divida pelo total de quilômetros rodados no mês, incluindo os quilômetros sem passageiro."
+    },
+    {
+      "q": "Carro automático ou manual para aplicativo?",
+      "a": "O automático dá conforto no trânsito de Curitiba, mas pode consumir mais e ter manutenção específica; o manual costuma ser mais simples e econômico. Compare consumo e custo de manutenção das versões exatas."
+    },
+    {
+      "q": "Onde vejo opções de seminovos para aplicativo em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. Confirme pelo WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Banco Central: cuidados ao contratar uma operação de crédito",
+      "url": "https://www.bcb.gov.br/meubc/faqs/p/cuidados-na-hora-de-contratar-uma-operacao-de-credito"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "consumo-carro-usado-cidade-estrada",
+    "financiamento-entrada-cet-custo-total",
+    "carro-automatico-ou-manual-curitiba"
+  ],
+  "videos": [
+    {
+      "id": "a0C8kpc_eKs",
+      "title": "Buchas da suspensão: quando verificar e por que elas são importantes | Carplus"
+    }
+  ]
+},
+{
+  "slug": "seminovo-ou-zero-km-custo-total-curitiba",
+  "title": "Seminovo ou zero km: compare o custo total antes de decidir",
+  "description": "Seminovo ou carro zero km? Compare depreciação, IPVA, seguro, revisões, garantia e financiamento para decidir pelo custo total em Curitiba.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "readingMinutes": 6,
+  "answer": "O seminovo costuma vencer no custo total quando está bem cuidado: ele já passou pela fase mais forte da desvalorização, tem IPVA e seguro calculados sobre um valor menor e pode entregar uma categoria superior pelo mesmo orçamento. O zero km faz mais sentido para quem valoriza garantia de fábrica longa, histórico conhecido desde o primeiro dia e pretende ficar muitos anos com o carro. A decisão certa compara o custo de vários anos, não só o preço da etiqueta.",
+  "image": "/images/editorial/seminovo-ou-zero-km-custo-total-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, loja de compra, venda e troca de veículos",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Depreciação",
+    "IPVA e seguro",
+    "Custo de vários anos"
+  ],
+  "sections": [
+    {
+      "id": "depreciacao",
+      "title": "1. A desvalorização dos primeiros anos pesa a favor do seminovo",
+      "paragraphs": [
+        "Todo carro perde valor com o tempo e com o uso, e essa perda tende a ser mais intensa nos primeiros anos de vida. Quem compra um seminovo de poucos anos deixa essa primeira queda para o dono anterior e, pelo mesmo orçamento, muitas vezes leva uma versão mais completa ou uma categoria acima da que conseguiria no zero km.",
+        "Para comparar com justiça, use a tabela Fipe como referência de preço médio do modelo e ano avaliados, lembrando que ela não é o preço de um exemplar específico: estado de conservação, quilometragem, histórico e região fazem o valor real variar para cima ou para baixo."
+      ]
+    },
+    {
+      "id": "custos-anuais",
+      "title": "2. IPVA, seguro e revisões acompanham o valor do carro",
+      "paragraphs": [
+        "No Paraná, o IPVA de automóveis é calculado sobre o valor venal do veículo, então um seminovo de valor menor tende a pagar menos imposto todo ano que o zero km equivalente. O seguro segue lógica parecida: o prêmio considera o valor do bem e o perfil do condutor, e vale cotar os dois cenários antes de decidir.",
+        "Nas revisões, o zero km pode exigir manutenção na rede autorizada para manter a garantia de fábrica, enquanto o seminovo fora de garantia permite escolher a oficina. Em compensação, o seminovo pode pedir itens de desgaste mais cedo, como pneus, freios e amortecedores, que devem entrar na conta da compra."
+      ]
+    },
+    {
+      "id": "garantia",
+      "title": "3. Garantia e histórico: o que o zero km entrega",
+      "paragraphs": [
+        "O zero km entrega histórico conhecido desde o primeiro quilômetro e a garantia de fábrica prevista para aquele modelo, com as condições do manual. Para quem roda muito, fica muitos anos com o carro ou simplesmente não quer surpresas, essa previsibilidade tem valor real e pode justificar o preço maior.",
+        "No seminovo, a previsibilidade se constrói com verificação: histórico de revisões, vistoria cautelar, consulta de débitos e de recall e um test-drive cuidadoso. Comprando de uma loja, pergunte quais são as condições de garantia oferecidas para aquele veículo e registre tudo por escrito no contrato."
+      ]
+    },
+    {
+      "id": "financiamento",
+      "title": "4. Financiamento: compare o total pago, não a parcela",
+      "paragraphs": [
+        "Taxas e prazos variam conforme o ano do veículo, a entrada e o perfil do comprador. Por isso, compare as propostas pelo Custo Efetivo Total e pelo total pago ao fim do contrato, somando entrada, parcelas, seguros e taxas, em vez de olhar só o valor mensal.",
+        "Um seminovo mais barato pode ser quitado em prazo menor, com menos juros no total, enquanto o zero km financiado em prazo longo pode custar bem mais que o preço de etiqueta. Faça as duas simulações completas antes de assinar qualquer proposta."
+      ],
+      "bullets": [
+        "Use a tabela Fipe como referência, ajustando pelo estado do exemplar.",
+        "Cote IPVA e seguro dos dois cenários antes de decidir.",
+        "No seminovo, some pneus, freios e revisões próximas ao preço de compra.",
+        "Compare o financiamento pelo Custo Efetivo Total e pelo total pago.",
+        "Registre por escrito as condições de garantia do veículo escolhido."
+      ]
+    },
+    {
+      "id": "decisao",
+      "title": "5. Decida pelo seu prazo de uso",
+      "paragraphs": [
+        "Se você troca de carro a cada poucos anos, o seminovo bem escolhido tende a proteger melhor o seu bolso da desvalorização. Se pretende ficar uma década com o mesmo carro e valoriza a garantia de fábrica, o zero km pode compensar. Em Curitiba e na região, considere também o seu trajeto diário: consumo e manutenção pesam mais para quem roda muito.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, você avalia seminovos do estoque atual, pode dar o seu usado na troca e comparar o custo total com calma. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Seminovo desvaloriza menos que zero km?",
+      "a": "Em geral, a desvalorização é mais intensa nos primeiros anos. Quem compra um seminovo de poucos anos deixa essa primeira queda para o dono anterior e tende a perder menos valor por ano."
+    },
+    {
+      "q": "O IPVA do seminovo é menor?",
+      "a": "Tende a ser, porque no Paraná o imposto é calculado sobre o valor venal do veículo. Um seminovo de valor menor paga menos IPVA que o zero km equivalente, mantidas as demais condições."
+    },
+    {
+      "q": "Vale a pena pagar mais pelo zero km pela garantia?",
+      "a": "Pode valer para quem roda muito, fica muitos anos com o carro e quer histórico conhecido e garantia de fábrica. Compare esse benefício com a economia total do seminovo bem verificado."
+    },
+    {
+      "q": "Como comparo o financiamento dos dois?",
+      "a": "Pelo Custo Efetivo Total e pelo total pago ao fim do contrato, somando entrada, parcelas, seguros e taxas. A parcela isolada esconde prazo e juros."
+    },
+    {
+      "q": "Onde comparo seminovos em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual, com possibilidade de dar o seu usado na troca. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Fipe: como interpretar o preço médio de veículos",
+      "url": "https://www.fipe.org.br/pt-br/indices/veiculos"
+    },
+    {
+      "name": "Banco Central: cuidados ao contratar uma operação de crédito",
+      "url": "https://www.bcb.gov.br/meubc/faqs/p/cuidados-na-hora-de-contratar-uma-operacao-de-credito"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "checklist-comprar-carro-usado-curitiba",
+    "vistoria-cautelar-carro-usado-curitiba",
+    "ipva-2027-parana-calendario-aliquota"
+  ],
+  "videos": [
+    {
+      "id": "uGf3nN0aVBg",
+      "title": "A importância da Vistoria Cautelar da parte mecânica | Carplus"
+    }
   ]
 }
 ];
