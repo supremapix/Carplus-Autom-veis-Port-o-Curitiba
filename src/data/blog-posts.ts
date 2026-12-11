@@ -924,8 +924,7 @@ export const blogPosts: BlogPost[] = [
   ],
   "videos": [
     { "id": "Yj18TOV_Row", "title": "Vai comprar ou revender um carro? Veja por que fazer uma vistoria cautelar" },
-    { "id": "33uIPlqWy_U", "title": "Vistoria veicular: o que é analisado nos laudos de documentação, pintura e estrutura?" },
-    { "id": "uGf3nN0aVBg", "title": "A importância da Vistoria Cautelar da parte mecânica | Carplus" }
+    { "id": "33uIPlqWy_U", "title": "Vistoria veicular: o que é analisado nos laudos de documentação, pintura e estrutura?" }
   ]
 },
 {
@@ -1389,8 +1388,8 @@ export const blogPosts: BlogPost[] = [
   ],
   "videos": [
     {
-      "id": "uGf3nN0aVBg",
-      "title": "A importância da Vistoria Cautelar da parte mecânica | Carplus"
+      "id": "Yj18TOV_Row",
+      "title": "Vai comprar ou revender um carro? Veja por que fazer uma vistoria cautelar"
     }
   ]
 }
