@@ -924,7 +924,8 @@ export const blogPosts: BlogPost[] = [
   ],
   "videos": [
     { "id": "Yj18TOV_Row", "title": "Vai comprar ou revender um carro? Veja por que fazer uma vistoria cautelar" },
-    { "id": "33uIPlqWy_U", "title": "Vistoria veicular: o que é analisado nos laudos de documentação, pintura e estrutura?" }
+    { "id": "33uIPlqWy_U", "title": "Vistoria veicular: o que é analisado nos laudos de documentação, pintura e estrutura?" },
+    { "id": "w6E_uw1-LGU", "title": "A importância da Vistoria Cautelar da parte mecânica | Carplus" }
   ]
 },
 {
@@ -1392,5 +1393,248 @@ export const blogPosts: BlogPost[] = [
       "title": "Vai comprar ou revender um carro? Veja por que fazer uma vistoria cautelar"
     }
   ]
+},
+{
+  "slug": "manutencao-preventiva-seminovo-revisao-freios-suspensao-curitiba",
+  "title": "Manutenção preventiva do seminovo: revisão, freios e suspensão em Curitiba",
+  "description": "Comprou ou vai comprar um seminovo em Curitiba? Veja o plano de manutenção preventiva: revisão, óleo, freios, suspensão, pneus e sinais que pedem oficina sem esperar.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "readingMinutes": 6,
+  "answer": "A manutenção preventiva de um seminovo começa pelo manual do proprietário e pelo histórico do exemplar: confirme quando foram trocados óleo, filtros, fluido de freio e correias, e revise freios, suspensão, pneus e alinhamento logo após a compra. Quem troca os itens de desgaste no prazo evita que uma peça barata vire um reparo caro e mantém o carro seguro no trânsito de Curitiba.",
+  "image": "/images/editorial/manutencao-preventiva-seminovo-revisao-freios-suspensao-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, com veículos seminovos em exposição",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Revisão em dia",
+    "Freios e suspensão",
+    "Sem surpresa na oficina"
+  ],
+  "sections": [
+    {
+      "id": "historico",
+      "title": "1. Comece pelo histórico e pelo manual do proprietário",
+      "paragraphs": [
+        "Antes de montar qualquer plano, junte o que existe sobre aquele exemplar: notas de revisão, carimbos no manual, etiquetas de troca de óleo e o registro de itens já substituídos. O manual do proprietário indica os intervalos de cada item para aquele motor e aquela versão, e é ele que manda, não uma regra genérica da internet.",
+        "Se o histórico estiver incompleto, trate os itens sem comprovação como vencidos e programe a troca. Óleo e filtro de óleo, filtro de ar, fluido de freio e líquido de arrefecimento são os primeiros da lista, porque protegem motor e frenagem e custam pouco perto do reparo que evitam."
+      ]
+    },
+    {
+      "id": "revisao",
+      "title": "2. O que uma revisão preventiva deve conferir",
+      "paragraphs": [
+        "Uma boa revisão vai além da troca de óleo: ela inspeciona velas, correias, mangueiras, bateria, sistema de arrefecimento, vazamentos e o estado dos fluidos de câmbio e direção, quando aplicável à versão. Peça o relatório por escrito, com o que foi trocado, o que foi apenas inspecionado e o que deve ser observado no próximo retorno.",
+        "Guarde todas as notas e registre a quilometragem de cada serviço. Esse histórico organizado vale dinheiro na revenda, porque o próximo comprador consegue ver que o carro foi cuidado, e ajuda a oficina a não trocar peça boa nem deixar passar item vencido."
+      ]
+    },
+    {
+      "id": "freios",
+      "title": "3. Freios: pastilha, disco e fluido têm prazo",
+      "paragraphs": [
+        "Pastilhas e discos são itens de desgaste: a espessura deve ser medida na revisão, e não avaliada só pelo barulho. Ruído ao frear, pedal baixo ou esponjoso, vibração no volante ao reduzir e o carro puxando para um lado são sinais para procurar a oficina sem esperar a próxima revisão programada.",
+        "O fluido de freio também envelhece, porque absorve umidade com o tempo, e deve ser substituído no intervalo indicado pelo fabricante. Freio em dia é item de segurança para você, para quem vai com você e para quem está no trânsito ao redor, no Centro, no Portão e em qualquer bairro de Curitiba."
+      ]
+    },
+    {
+      "id": "suspensao",
+      "title": "4. Suspensão e pneus: conforto, estabilidade e desgaste",
+      "paragraphs": [
+        "Amortecedores, buchas, bandejas, pivôs e terminais trabalham juntos para manter o pneu em contato com o asfalto. Batidas secas em buracos, balanço excessivo depois de lombadas, desgaste irregular dos pneus e direção imprecisa indicam que algum componente pede inspeção. Rodar com a suspensão cansada aumenta a distância de frenagem e acelera o desgaste dos pneus.",
+        "Confira a calibragem dos pneus com frequência, faça rodízio, alinhamento e balanceamento nos intervalos recomendados e respeite a medida indicada para a versão. Pneu careca ou vencido, mesmo com sulco aparente, perde aderência na chuva, situação comum em Curitiba, e deve ser substituído."
+      ],
+      "bullets": [
+        "Confirme o histórico: o que não tem comprovação, trate como vencido.",
+        "Siga os intervalos do manual do proprietário da sua versão.",
+        "Meça pastilhas e discos; troque o fluido de freio no prazo.",
+        "Inspecione amortecedores, buchas e terminais a cada revisão.",
+        "Calibre os pneus e faça alinhamento, balanceamento e rodízio."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Na compra do seminovo, some a revisão ao orçamento",
+      "paragraphs": [
+        "Quem está escolhendo um seminovo deve incluir no orçamento uma primeira revisão completa e os itens de desgaste próximos do fim, como pneus e freios. Assim, o preço real do carro fica claro e não aparece como surpresa no primeiro mês. Na visita, pergunte o que já foi revisado, peça os comprovantes e faça uma vistoria cautelar para conhecer procedência e estrutura.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você compara os seminovos do estoque atual e tira dúvidas sobre histórico, troca e financiamento. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258 e já leve a sua lista de itens para conferir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual é a primeira manutenção ao comprar um seminovo?",
+      "a": "Uma revisão completa com troca dos itens sem comprovação de histórico: óleo e filtros, fluido de freio, líquido de arrefecimento e inspeção de freios, suspensão e pneus, seguindo o manual do proprietário."
+    },
+    {
+      "q": "Como sei se as pastilhas de freio estão no fim?",
+      "a": "Pela medição da espessura na revisão. Ruído ao frear, pedal baixo, vibração ou o carro puxando para um lado são sinais para inspecionar sem esperar."
+    },
+    {
+      "q": "Suspensão cansada afeta a segurança?",
+      "a": "Sim. Amortecedores e buchas desgastados aumentam a distância de frenagem, reduzem a estabilidade e aceleram o desgaste dos pneus. Batidas e balanço excessivo pedem inspeção."
+    },
+    {
+      "q": "De quanto em quanto tempo devo revisar o carro?",
+      "a": "Nos intervalos de tempo ou quilometragem indicados no manual do proprietário da sua versão, o que vencer primeiro. Uso intenso em trânsito urbano pode pedir intervalos menores."
+    },
+    {
+      "q": "Onde vejo seminovos revisados em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. Pergunte pelo histórico de cada veículo pelo WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "checklist-comprar-carro-usado-curitiba",
+    "vistoria-cautelar-carro-usado-curitiba",
+    "primeiro-carro-trabalhar-aplicativo-curitiba"
+  ],
+  "videos": [
+    {
+      "id": "a0C8kpc_eKs",
+      "title": "Buchas da suspensão: quando verificar e por que elas são importantes | Carplus"
+    },
+    {
+      "id": "3DCLHYZjBnw",
+      "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba"
+    }
+  ]
+},
+{
+  "slug": "carro-hibrido-ou-eletrico-usado-curitiba-o-que-avaliar",
+  "title": "Carro híbrido ou elétrico usado em Curitiba: o que avaliar antes da compra",
+  "description": "Híbrido ou elétrico usado em Curitiba? Avalie bateria, autonomia real, recarga em casa e no condomínio, manutenção, garantia e custo total antes de fechar.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "readingMinutes": 6,
+  "answer": "Entre um híbrido e um elétrico usado, a decisão em Curitiba depende da sua rotina de recarga e da distância diária: o híbrido dispensa tomada e economiza combustível no trânsito urbano, enquanto o elétrico entrega o menor custo por quilômetro para quem consegue recarregar em casa ou no trabalho. Nos dois casos, o item decisivo é o estado da bateria de tração, que deve ser verificado com diagnóstico e histórico antes da compra.",
+  "image": "/images/editorial/carro-hibrido-ou-eletrico-usado-curitiba-o-que-avaliar.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, loja de compra, venda e troca de veículos",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Bateria de tração",
+    "Recarga na rotina",
+    "Custo por km"
+  ],
+  "sections": [
+    {
+      "id": "diferenca",
+      "title": "1. Híbrido, híbrido plug-in e elétrico: a diferença prática",
+      "paragraphs": [
+        "O híbrido convencional combina motor a combustão e motor elétrico, recarrega a própria bateria ao rodar e ao frear e não precisa de tomada. O híbrido plug-in tem bateria maior, pode ser recarregado na tomada e roda trechos só no modo elétrico, mantendo o motor a combustão para viagens. O elétrico puro depende totalmente da recarga externa.",
+        "Para quem mora em apartamento sem ponto de recarga garantido em Curitiba, o híbrido convencional costuma ser o caminho mais simples. Para quem tem garagem com tomada ou recarga no trabalho e roda uma distância diária previsível, o elétrico pode reduzir bastante o gasto mensal com energia em comparação ao combustível."
+      ]
+    },
+    {
+      "id": "bateria",
+      "title": "2. A bateria de tração é o coração da avaliação",
+      "paragraphs": [
+        "Em um híbrido ou elétrico usado, peça a verificação do estado de saúde da bateria de tração, o histórico de revisões e a informação sobre a garantia da bateria daquele modelo e ano, com as condições registradas por escrito. Quilometragem alta, por si só, não condena a bateria; o que importa é o diagnóstico e como o carro foi usado e mantido.",
+        "Faça um test-drive longo o bastante para observar o comportamento do conjunto: no híbrido, a alternância suave entre os motores; no elétrico, a autonomia indicada caindo de forma compatível com o trajeto, sem alertas no painel. Qualquer luz de advertência do sistema híbrido ou elétrico deve ser investigada antes da compra, nunca depois."
+      ]
+    },
+    {
+      "id": "autonomia",
+      "title": "3. Autonomia real e recarga na sua rotina",
+      "paragraphs": [
+        "A autonomia divulgada vem de ensaios padronizados, como os da tabela do Programa Brasileiro de Etiquetagem Veicular do Inmetro, e o uso real varia com trânsito, ar-condicionado, relevo, carga e temperatura. Compare a sua distância diária típica, com folga para desvios e imprevistos, com a autonomia realista do modelo avaliado.",
+        "Se a escolha for um elétrico ou plug-in, confirme antes onde você vai recarregar: instalação no condomínio depende de autorização e de projeto elétrico adequado, e a recarga pública deve entrar no cálculo de tempo e custo. Quem resolve a recarga antes da compra evita o arrependimento mais comum de quem migra para o elétrico."
+      ]
+    },
+    {
+      "id": "custos",
+      "title": "4. Manutenção, seguro e custo total",
+      "paragraphs": [
+        "Híbridos e elétricos têm menos itens de desgaste no motor, mas continuam pedindo pneus, freios, suspensão, alinhamento e revisões programadas, além de cuidados específicos com o sistema de alta tensão, que só deve ser mexido por profissionais habilitados. Cote o seguro do modelo exato e some IPVA, revisões e energia ou combustível para comparar o custo de vários anos.",
+        "Na revenda, o histórico de revisões e o diagnóstico da bateria pesam a favor. Guarde os comprovantes desde o primeiro dia: eles são a prova de cuidado que o próximo comprador vai pedir, do mesmo jeito que você está pedindo agora."
+      ],
+      "bullets": [
+        "Sem tomada garantida, o híbrido convencional é o caminho simples.",
+        "Peça diagnóstico da bateria de tração e as condições de garantia por escrito.",
+        "Compare a autonomia realista com a sua distância diária, com folga.",
+        "Resolva a recarga em casa ou no condomínio antes de comprar o elétrico.",
+        "Cote seguro e some energia, IPVA e revisões no custo total."
+      ]
+    },
+    {
+      "id": "decisao",
+      "title": "5. Decida pela rotina, não pela moda",
+      "paragraphs": [
+        "Se a sua rotina é urbana, com trânsito pesado no Centro, no Portão e nos demais bairros, o híbrido entrega economia sem mudar nenhum hábito. Se você recarrega em casa e roda distâncias previsíveis, o elétrico tende a entregar o menor custo por quilômetro. Para viagens longas frequentes sem planejamento de recarga, o híbrido continua mais flexível.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você avalia os veículos do estoque atual, pode dar o seu usado na troca e comparar híbridos, elétricos e modelos a combustão com calma. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Híbrido usado precisa de tomada?",
+      "a": "O híbrido convencional, não: ele recarrega a própria bateria ao rodar e ao frear. Só o híbrido plug-in e o elétrico puro dependem de recarga externa."
+    },
+    {
+      "q": "O que devo verificar na bateria de um híbrido ou elétrico usado?",
+      "a": "O estado de saúde da bateria de tração por diagnóstico, o histórico de revisões e as condições de garantia da bateria daquele modelo, registrados por escrito antes da compra."
+    },
+    {
+      "q": "A autonomia do elétrico é a mesma da divulgação?",
+      "a": "Não necessariamente. A autonomia divulgada vem de ensaios padronizados; trânsito, ar-condicionado, relevo e carga mudam o resultado real. Compare com a sua distância diária, com folga."
+    },
+    {
+      "q": "Posso instalar recarga no condomínio?",
+      "a": "Depende de autorização do condomínio e de projeto elétrico adequado às normas. Confirme essa possibilidade antes de comprar um elétrico ou plug-in."
+    },
+    {
+      "q": "Onde comparo híbridos e seminovos em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual, com possibilidade de dar o seu usado na troca. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Fipe: como interpretar o preço médio de veículos",
+      "url": "https://www.fipe.org.br/pt-br/indices/veiculos"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "consumo-carro-usado-cidade-estrada",
+    "seminovo-ou-zero-km-custo-total-curitiba",
+    "carro-automatico-ou-manual-curitiba"
+  ],
+  "videos": []
 }
 ];
