@@ -6,19 +6,40 @@ import { StaticRouter } from 'react-router-dom';
 import { AppContent } from '../src/App';
 import { blogPosts } from '../src/data/blog-posts';
 import { BLOG_TITLE, BLOG_DESCRIPTION, SITE_URL, blogUrl, buildBlogJsonLd, buildBlogArticleJsonLd } from '../src/lib/blog-seo';
+import sharp from 'sharp';
 
 const escape = (text: string) => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+// OG image p/ WhatsApp/redes: sempre PNG 1200x630 (nunca SVG/WebP).
+// Gera a partir da capa do artigo no build; se falhar, usa a imagem oficial da home.
+const ogFallback = 'https://img.carplusautos.com.br/redes.png';
+async function ogImageFor(imagePath: string): Promise<string> {
+  const pngPath = imagePath.replace(/\.(svg|webp|jpe?g)$/i, '.png');
+  try {
+    const input = await fs.readFile(path.join('public', imagePath));
+    const output = path.join('dist', pngPath);
+    await fs.mkdir(path.dirname(output), { recursive: true });
+    await sharp(input).resize(1200, 630, { fit: 'cover', position: 'bottom' }).png().toFile(output);
+    return new URL(pngPath, SITE_URL).href;
+  } catch { return ogFallback; }
+}
+// RealFavicon: gera web-app-manifest-192/512 a partir da logo oficial (favicon-512).
+try {
+  for (const size of [192, 512]) {
+    await sharp(await fs.readFile('public/favicon-512x512.png')).resize(size, size).png().toFile(`dist/web-app-manifest-${size}x${size}.png`);
+  }
+} catch { /* mantem os icones existentes */ }
+
 const template = await fs.readFile('dist/index.html', 'utf8');
-const pages = [
-  { route: '/blog', title: BLOG_TITLE, description: BLOG_DESCRIPTION, image: new URL(blogPosts[0].image, SITE_URL).href, type: 'website', imageSize: blogPosts[0].imageSize, imageAlt: blogPosts[0].imageAlt, jsonLd: buildBlogJsonLd() },
-  ...blogPosts.map(post => ({ route: `/blog/${post.slug}`, title: `${post.title} | Carplus Autos`, description: post.description, image: new URL(post.image, SITE_URL).href, type: 'article', imageSize: post.imageSize, imageAlt: post.imageAlt, jsonLd: buildBlogArticleJsonLd(post) })),
-];
+const pages = await Promise.all([
+  { route: '/blog', title: BLOG_TITLE, description: BLOG_DESCRIPTION, image: await ogImageFor(blogPosts[0].image), type: 'website', imageSize: blogPosts[0].imageSize, imageAlt: blogPosts[0].imageAlt, jsonLd: buildBlogJsonLd() },
+  ...blogPosts.map(async post => ({ route: `/blog/${post.slug}`, title: `${post.title} | Carplus Autos`, description: post.description, image: await ogImageFor(post.image), type: 'article', imageSize: post.imageSize, imageAlt: post.imageAlt, jsonLd: buildBlogArticleJsonLd(post) })),
+]);
 for (const page of pages) {
   let html = template.replace(/<title>[^<]*<\/title>/, `<title>${escape(page.title)}</title>`);
   const meta: Record<string, string> = {
     description: page.description, robots: 'index, follow, max-image-preview:large',
     'og:title': page.title, 'og:description': page.description, 'og:url': SITE_URL + page.route, 'og:type': page.type,
-    'og:image': page.image, 'og:image:secure_url': page.image, 'og:image:alt': page.imageAlt,
+    'og:image': page.image, 'og:image:secure_url': page.image, 'og:image:type': 'image/png', 'og:image:alt': page.imageAlt,
     'twitter:title': page.title, 'twitter:description': page.description, 'twitter:image': page.image,
   };
   for (const [key, value] of Object.entries(meta)) {
@@ -27,8 +48,8 @@ for (const page of pages) {
     const regex = new RegExp(`<meta ${attr}="${key}"[^>]*>`, 'g');
     html = regex.test(html) ? html.replace(regex, tag) : html.replace('</head>', `    ${tag}\n  </head>`);
   }
-  html = html.replace(/\s*<meta property="og:image:(?:type|width|height)"[^>]*>/g, '');
-  if (page.imageSize) html = html.replace('</head>', `    <meta property="og:image:width" content="${page.imageSize.width}" />\n    <meta property="og:image:height" content="${page.imageSize.height}" />\n  </head>`);
+  html = html.replace(/\s*<meta property="og:image:(?:width|height)"[^>]*>/g, '');
+  html = html.replace('</head>', `    <meta property="og:image:width" content="1200" />\n    <meta property="og:image:height" content="630" />\n  </head>`);
   const ld = JSON.stringify(page.jsonLd).replaceAll('<', '\\u003c');
   html = html.replace('</head>', `    <link rel="canonical" href="${SITE_URL + page.route}" />\n    <script type="application/ld+json" id="page-json-ld">${ld}</script>\n  </head>`);
   const body = renderToString(<StaticRouter location={page.route}><AppContent /></StaticRouter>);

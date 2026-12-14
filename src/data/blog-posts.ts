@@ -1636,5 +1636,237 @@ export const blogPosts: BlogPost[] = [
     "carro-automatico-ou-manual-curitiba"
   ],
   "videos": []
+},
+{
+  "slug": "como-consultar-recall-antes-de-comprar-seminovo-curitiba",
+  "title": "Como consultar recall antes de comprar um seminovo em Curitiba",
+  "description": "Antes de comprar um seminovo em Curitiba, consulte se há recall pendente pelo chassi, entenda o que o recall corrige e o que pedir à loja e à concessionária.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "readingMinutes": 6,
+  "answer": "Para consultar recall antes de comprar um seminovo, tenha o número do chassi do veículo e faça a consulta gratuita no serviço oficial do governo federal e no canal da montadora. Se houver recall pendente, o reparo é feito sem custo pela rede autorizada da marca, mas você deve confirmar o agendamento e guardar o comprovante de conclusão antes de considerar o assunto encerrado.",
+  "image": "/images/editorial/como-consultar-recall-antes-de-comprar-seminovo-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, com veículos seminovos em exposição",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Consulta pelo chassi",
+    "Recall sem custo",
+    "Comprovante guardado"
+  ],
+  "sections": [
+    {
+      "id": "o-que-e",
+      "title": "1. O que é recall e por que ele importa na compra",
+      "paragraphs": [
+        "Recall é a convocação feita pela montadora quando um defeito de fabricação pode afetar a segurança ou a conformidade do veículo. A correção é realizada pela rede autorizada da marca sem custo para o proprietário, e vale para o veículo, não apenas para o primeiro dono: quem compra o seminovo herda tanto o direito ao reparo quanto a pendência, se ela ainda não foi resolvida.",
+        "Por isso, a consulta de recall entra no mesmo roteiro da vistoria cautelar e da conferência de documentos. Um recall pendente não significa, por si só, que o carro é uma má compra, mas significa que existe um reparo de segurança a fazer, com agendamento, deslocamento e comprovante a guardar. Saber disso antes de fechar evita surpresa depois da transferência."
+      ]
+    },
+    {
+      "id": "consulta",
+      "title": "2. Passo a passo da consulta pelo chassi",
+      "paragraphs": [
+        "Peça o número do chassi do exemplar que você está avaliando; ele consta no documento do veículo e em pontos de identificação do próprio carro. Com o chassi em mãos, faça a consulta no serviço oficial de consulta sobre recall de veículos do governo federal e, em seguida, confirme no canal oficial da montadora daquele modelo, porque é a marca que mantém o registro de conclusão do reparo.",
+        "Se a consulta indicar recall pendente, anote qual é a campanha, o que será corrigido e qual concessionária pode atender em Curitiba e região. Se indicar que não há pendência, guarde a tela ou o comprovante da consulta com a data: esse registro faz parte do histórico do carro e ajuda você, inclusive, numa futura revenda."
+      ],
+      "bullets": [
+        "Tenha o número do chassi do exemplar exato que você vai comprar.",
+        "Consulte o serviço oficial do governo federal e o canal da montadora.",
+        "Se houver pendência, anote a campanha e onde o reparo pode ser feito.",
+        "Guarde o comprovante da consulta e, depois, o de conclusão do reparo."
+      ]
+    },
+    {
+      "id": "pendente",
+      "title": "3. Achou recall pendente: o que fazer antes de fechar",
+      "paragraphs": [
+        "Combine com a loja como a pendência será resolvida: o ideal é que o reparo seja agendado e concluído, ou que fique registrado por escrito quem fará o agendamento e em qual prazo após a compra. Como o serviço é gratuito na rede autorizada, o ponto central não é custo, e sim tempo, disponibilidade de peça e o comprovante final.",
+        "Não trate recall de item de segurança como detalhe adiável. Freios, airbags, cintos, direção e sistema de combustível são exemplos de conjuntos que já motivaram convocações no Brasil. Rodar com a correção pendente mantém o risco que a montadora identificou; resolver logo após a compra, ou antes dela, é a decisão correta."
+      ]
+    },
+    {
+      "id": "diferencas",
+      "title": "4. Recall, revisão e vistoria cautelar são coisas diferentes",
+      "paragraphs": [
+        "A revisão programada cuida do desgaste natural e segue o manual do proprietário. A vistoria cautelar avalia procedência, estrutura e sinais de reparos anteriores. O recall corrige um defeito de fabricação reconhecido pela montadora. Um não substitui o outro: o seminovo ideal passa pelos três olhares, cada um com o seu comprovante.",
+        "Na hora de comparar dois exemplares parecidos em Curitiba, o histórico organizado pesa: revisões registradas, vistoria aprovada e recall consultado e resolvido mostram cuidado de quem vende e reduzem a incerteza de quem compra. É esse conjunto que você deve pedir para ver, e não apenas a quilometragem no painel."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Leve a consulta de recall para a sua lista de compra",
+      "paragraphs": [
+        "Monte a sua lista antes da visita: chassi para consultar o recall, documentos para conferir a transferência no Paraná, histórico de revisões e uma vistoria cautelar para procedência e estrutura. Com esses quatro itens, a decisão deixa de ser impressão e vira verificação, seja no Portão, no Centro ou em qualquer bairro de Curitiba.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você avalia os seminovos do estoque atual, pode dar o seu usado na troca e tira dúvidas sobre histórico e documentos de cada veículo. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258 e já peça o chassi do exemplar que você quer consultar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Como consulto se um seminovo tem recall pendente?",
+      "a": "Com o número do chassi, faça a consulta gratuita no serviço oficial do governo federal e confirme no canal da montadora do modelo. Guarde o comprovante da consulta com a data."
+    },
+    {
+      "q": "Recall de seminovo é pago pelo comprador?",
+      "a": "Não. A correção de recall é feita sem custo pela rede autorizada da marca, e o direito acompanha o veículo, não apenas o primeiro dono."
+    },
+    {
+      "q": "Recall pendente impede a compra do carro?",
+      "a": "Não impede, mas deve ser resolvido: combine por escrito o agendamento e a conclusão do reparo, principalmente se envolver item de segurança, e guarde o comprovante."
+    },
+    {
+      "q": "Onde consigo o número do chassi para consultar?",
+      "a": "No documento do veículo e nos pontos de identificação do próprio carro. Peça à loja o chassi do exemplar exato que você está avaliando."
+    },
+    {
+      "q": "Onde vejo seminovos com histórico em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. Peça o chassi e o histórico pelo WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    },
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "vistoria-cautelar-carro-usado-curitiba",
+    "checklist-comprar-carro-usado-curitiba",
+    "documentos-transferencia-veiculo-parana"
+  ],
+  "videos": []
+},
+{
+  "slug": "pneus-do-seminovo-rodizio-alinhamento-balanceamento-curitiba",
+  "title": "Pneus do seminovo: rodízio, alinhamento e balanceamento em Curitiba",
+  "description": "Pneus do seminovo em Curitiba: como avaliar sulco e idade, quando fazer rodízio, alinhamento e balanceamento e o que conferir antes de comprar.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "readingMinutes": 6,
+  "answer": "Nos pneus de um seminovo, confira três coisas antes de comprar: a profundidade do sulco, a idade indicada no flanco e o desgaste uniforme entre os quatro pneus. Depois da compra, mantenha a calibragem correta, faça o rodízio nos intervalos recomendados e alinhe e balanceie sempre que trocar pneus, mexer na suspensão ou perceber vibração e desgaste irregular.",
+  "image": "/images/editorial/pneus-do-seminovo-rodizio-alinhamento-balanceamento-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, loja de compra, venda e troca de veículos",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Sulco e idade",
+    "Rodízio no prazo",
+    "Alinhamento em dia"
+  ],
+  "sections": [
+    {
+      "id": "avaliar",
+      "title": "1. Como avaliar os pneus do seminovo na visita",
+      "paragraphs": [
+        "Olhe os quatro pneus, não só os da frente. O sulco precisa estar acima do indicador de desgaste moldado na banda de rodagem; pneu no limite perde aderência, principalmente na chuva, situação frequente em Curitiba. Confira também o flanco: cortes, bolhas, ressecamento e a data de fabricação gravada no pneu contam a história que o sulco sozinho não mostra.",
+        "Desgaste desigual é um recado. Um pneu gasto só por dentro ou só por fora sugere desalinhamento ou componente de suspensão cansado; desgaste em manchas sugere balanceamento ou amortecedor. Se os quatro pneus forem de medidas ou modelos muito diferentes, pergunte o motivo e some a eventual troca ao orçamento da compra."
+      ]
+    },
+    {
+      "id": "rodizio",
+      "title": "2. Rodízio: por que trocar os pneus de posição",
+      "paragraphs": [
+        "Os pneus dianteiros e traseiros desgastam em ritmos diferentes, porque tração, direção e peso não se distribuem por igual. O rodízio troca os pneus de posição nos intervalos indicados pelo manual do proprietário e pelo fabricante do pneu, para que o conjunto desgaste por igual e dure mais, sem perder o comportamento equilibrado do carro.",
+        "Aproveite o rodízio para inspecionar freios, suspensão e o estepe, que muita gente esquece até o dia em que precisa dele. Registre a quilometragem de cada rodízio no histórico do carro: esse cuidado aparece na revenda e ajuda a oficina a decidir a hora certa da troca do conjunto."
+      ],
+      "bullets": [
+        "Confira sulco, flanco e idade dos quatro pneus, não só dos dianteiros.",
+        "Desgaste desigual indica alinhamento, balanceamento ou suspensão.",
+        "Faça o rodízio nos intervalos do manual e registre a quilometragem.",
+        "Não esqueça o estepe: calibre e inspecione junto com o conjunto."
+      ]
+    },
+    {
+      "id": "alinhamento",
+      "title": "3. Alinhamento e balanceamento: sinais de que está na hora",
+      "paragraphs": [
+        "Alinhamento é o ajuste dos ângulos das rodas; balanceamento é a distribuição de peso do conjunto roda e pneu. Carro puxando para um lado, volante torto em linha reta, vibração em determinada velocidade e desgaste irregular são sinais clássicos de que um dos dois, ou os dois, pedem atenção.",
+        "Faça alinhamento e balanceamento ao trocar pneus, após impacto forte em buraco ou guia, ao substituir componentes de suspensão ou direção e sempre que o desgaste irregular aparecer. Rodar desalinhado encurta a vida do pneu e pode mascarar um problema maior, como buchas e terminais desgastados."
+      ]
+    },
+    {
+      "id": "calibragem",
+      "title": "4. Calibragem correta: o cuidado mais barato e mais esquecido",
+      "paragraphs": [
+        "A pressão indicada para a sua versão está no manual e, em muitos modelos, numa etiqueta na porta ou na tampa do combustível. Pneu murcho aumenta o consumo, esquenta, desgasta as bordas e piora a frenagem; pneu cheio demais reduz a área de contato e desgasta o centro. Confira a calibragem com os pneus frios, incluindo o estepe.",
+        "Em Curitiba, onde o mesmo dia pode ter chuva forte e trânsito pesado no Centro, no Portão e nos demais bairros, pneu calibrado e com sulco é item de segurança, não de estética. É também o cuidado que mais protege o investimento que você fez no seminovo."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Some os pneus ao orçamento real da compra",
+      "paragraphs": [
+        "Se o seminovo avaliado estiver com pneus no fim da vida, some a troca do conjunto, o alinhamento e o balanceamento ao preço antes de decidir. Assim você compara exemplares pelo custo real dos primeiros meses, e não só pelo valor anunciado, e evita a surpresa de uma troca completa logo após a transferência.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você compara os seminovos do estoque atual, pode dar o seu usado na troca e avalia pneus, histórico e revisão de cada veículo com calma. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Como sei se o pneu do seminovo está no fim?",
+      "a": "Pelo indicador de desgaste no sulco, por cortes, bolhas e ressecamento no flanco e pela idade gravada no pneu. Desgaste desigual também indica problema de alinhamento ou suspensão."
+    },
+    {
+      "q": "De quanto em quanto tempo devo fazer rodízio de pneus?",
+      "a": "Nos intervalos indicados no manual do proprietário e pelo fabricante do pneu. Aproveite para inspecionar freios, suspensão e estepe, e registre a quilometragem."
+    },
+    {
+      "q": "Quando devo alinhar e balancear?",
+      "a": "Ao trocar pneus, após impacto forte, ao mexer na suspensão ou direção e quando houver vibração, volante torto, carro puxando ou desgaste irregular."
+    },
+    {
+      "q": "Qual é a calibragem certa dos pneus?",
+      "a": "A indicada no manual do proprietário e na etiqueta do veículo para a sua versão, conferida com os pneus frios e incluindo o estepe."
+    },
+    {
+      "q": "Onde comparo seminovos em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual, com possibilidade de dar o seu usado na troca. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "manutencao-preventiva-seminovo-revisao-freios-suspensao-curitiba",
+    "checklist-comprar-carro-usado-curitiba",
+    "vistoria-cautelar-carro-usado-curitiba"
+  ],
+  "videos": []
 }
 ];
