@@ -14,7 +14,7 @@ export function BlogArticle() {
   if (!post) return <NotFound />;
   const related = blogPosts.filter(item => post.relatedSlugs.includes(item.slug));
   return <>
-    <SeoHead title={`${post.title} | Carplus Autos`} description={post.description} canonicalUrl={blogUrl(post)} ogType="article" ogImage={new URL(post.image, SITE_URL).href} ogImageAlt={post.imageAlt} ogImageSize={post.imageSize} jsonLd={buildBlogArticleJsonLd(post)} />
+    <SeoHead title={`${post.title} | Carplus Autos`} description={post.description} canonicalUrl={blogUrl(post)} ogType="article" ogImage={new URL(post.image.replace(/\.(svg|webp|jpe?g)$/i, ".png"), SITE_URL).href} ogImageAlt={post.imageAlt} ogImageSize={post.imageSize} jsonLd={buildBlogArticleJsonLd(post)} />
     <article className="blog-article">
       <header className="bg-[#101010] text-white pt-8 pb-10 sm:pt-10 sm:pb-14 border-b-4 border-[#F59C00]"><Container>
         <nav aria-label="Breadcrumb" className="text-sm text-[#D0D0D0] flex flex-wrap gap-x-3 gap-y-2 mb-8"><Link to="/" className="hover:underline">Início</Link><span aria-hidden="true">/</span><Link to="/blog" className="hover:underline">Blog</Link><span aria-hidden="true">/</span><span aria-current="page">{post.category}</span></nav>
@@ -24,7 +24,7 @@ export function BlogArticle() {
       </Container></header>
       <Container className="py-8 sm:py-12">
         <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_280px] xl:gap-14">
-          <div className="min-w-0 max-w-3xl">
+          <div className="min-w-0 w-full">
             <figure className="mb-8"><img src={post.image} alt={post.imageAlt} width={post.imageSize?.width ?? 960} height={post.imageSize?.height ?? 640} fetchPriority="high" className={`w-full ${post.imageSize ? 'aspect-video' : 'aspect-[3/2]'} object-contain rounded-xl bg-[#F6F6F6]`} /><figcaption className="mt-3 text-xs leading-relaxed text-[#666]">{post.imageCaption}</figcaption></figure>
             {post.stickers && <ul aria-label="Temas do guia" className="mb-7 flex flex-wrap gap-2">{post.stickers.map(sticker => <li key={sticker} className="rounded-full border border-[#B47723] bg-[#FFF0D5] px-3 py-1 text-sm font-bold text-[#593507] motion-safe:transition-transform motion-safe:hover:-translate-y-0.5">{sticker}</li>)}</ul>}
             <section aria-labelledby="resposta-direta" className="mb-8 rounded-r-xl border-l-4 border-[#F59C00] bg-[#FFF6E6] p-5 sm:p-7"><h2 id="resposta-direta" className="font-display text-xl font-bold">Em resumo</h2><p className="mt-3 text-base sm:text-lg leading-relaxed text-[#333]">{post.answer}</p></section>
@@ -36,7 +36,7 @@ export function BlogArticle() {
             <Link to="/blog" className="mt-8 inline-flex items-center gap-2 font-bold text-sm hover:underline"><ArrowLeft size={18} /> Voltar para o blog</Link>
           </div>
           <aside className="lg:sticky lg:top-24 rounded-2xl bg-[#131313] p-6 text-white border-t-4 border-[#F59C00]">
-            <p className="text-xs tracking-widest uppercase font-bold text-[#F59C00]">Carplus Autos · Curitiba</p><h2 className="font-display text-2xl leading-tight font-bold mt-4">Seu próximo passo começa com informação.</h2><p className="mt-4 text-sm leading-relaxed text-[#D0D0D0]">Consulte os veículos e converse sobre sua necessidade com a loja no bairro Portão.</p><Link to={post.cta.href} className="mt-6 flex items-center justify-between gap-3 bg-[#F59C00] text-black p-4 rounded-lg font-bold text-sm hover:bg-[#FFAE22]">{post.cta.label}<ArrowRight size={18} aria-hidden="true" /></Link><Link to="/contato" className="block mt-4 text-sm underline underline-offset-4">Endereço e contato</Link><p className="mt-6 text-xs leading-relaxed text-[#AAA]">As imagens do blog são ilustrativas. Consulte o estoque para confirmar a disponibilidade.</p>
+            <p className="text-xs tracking-widest uppercase font-bold text-[#F59C00]">Carplus Autos · Curitiba</p><h2 className="font-display text-2xl leading-tight font-bold mt-4">Seu próximo passo começa com informação.</h2><p className="mt-4 text-sm leading-relaxed text-[#D0D0D0]">Consulte os veículos e converse sobre sua necessidade com a loja no bairro Portão.</p><Link to={post.cta.href} className="mt-6 flex items-center justify-center gap-3 bg-[#F59C00] text-black px-5 py-3.5 rounded-full font-bold text-sm uppercase tracking-wide hover:bg-[#FFAE22]">{post.cta.label}<ArrowRight size={18} aria-hidden="true" /></Link><Link to="/contato" className="block mt-4 text-sm underline underline-offset-4">Endereço e contato</Link><p className="mt-6 text-xs leading-relaxed text-[#AAA]">As imagens do blog são ilustrativas. Consulte o estoque para confirmar a disponibilidade.</p>
           </aside>
         </div>
       </Container>
