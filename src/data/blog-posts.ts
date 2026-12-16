@@ -1868,5 +1868,242 @@ export const blogPosts: BlogPost[] = [
     "vistoria-cautelar-carro-usado-curitiba"
   ],
   "videos": []
+},
+{
+  "slug": "cambio-automatico-oleo-manutencao-seminovo-curitiba",
+  "title": "Câmbio automático do seminovo: óleo, manutenção e sinais de alerta em Curitiba",
+  "description": "Câmbio automático de seminovo em Curitiba: por que o óleo importa, o que conferir no histórico, sinais de desgaste e como testar antes de comprar.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "readingMinutes": 6,
+  "answer": "No câmbio automático de um seminovo, o óleo é item de manutenção, não detalhe: ele lubrifica, refrigera e comanda as trocas de marcha. Antes de comprar, peça o histórico de troca do fluido, faça um teste de rodagem com o carro frio e quente observando trancos, atrasos e patinagem, e some uma eventual troca de óleo e filtro ao orçamento se não houver registro.",
+  "image": "/images/editorial/cambio-automatico-oleo-manutencao-seminovo-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, com veículos seminovos em exposição",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Óleo do câmbio",
+    "Histórico registrado",
+    "Teste frio e quente"
+  ],
+  "sections": [
+    {
+      "id": "oleo",
+      "title": "1. Por que o óleo do câmbio automático importa tanto",
+      "paragraphs": [
+        "Diferente do óleo do motor, que muita gente lembra de trocar, o fluido do câmbio automático costuma ser esquecido — e é ele que lubrifica as peças internas, ajuda a refrigerar o conjunto e transmite a pressão que comanda as trocas de marcha. Com o uso e o calor, esse fluido degrada, escurece e perde as propriedades, e o câmbio passa a trocar de marcha com menos suavidade.",
+        "O canal da Carplus mostra isso de forma bem visual num vídeo curto: óleo de câmbio muito escuro, com aspecto de café, é sinal de fluido vencido e de manutenção atrasada. Cor sozinha não é diagnóstico completo, mas é um alerta para investigar o histórico daquele exemplar antes de fechar a compra."
+      ]
+    },
+    {
+      "id": "historico",
+      "title": "2. O que pedir no histórico do seminovo",
+      "paragraphs": [
+        "Pergunte se há registro de troca do óleo do câmbio, com data, quilometragem e o tipo de fluido utilizado, sempre conforme a especificação do fabricante daquele modelo. Cada câmbio — automático convencional, CVT ou automatizado — pede fluido e procedimento próprios; usar o produto errado pode criar o problema que a manutenção queria evitar.",
+        "Se não houver registro, não descarte o carro automaticamente, mas trate a troca como item do orçamento dos primeiros meses e combine isso por escrito na negociação. O que não dá é comprar no escuro: câmbio é um dos conjuntos mais caros do carro, e prevenção documentada vale mais que promessa verbal."
+      ],
+      "bullets": [
+        "Peça registro de troca de óleo do câmbio com data e quilometragem.",
+        "Confirme se o fluido usado segue a especificação do fabricante.",
+        "Sem registro, some a troca de óleo e filtro ao orçamento inicial.",
+        "Nunca misture tipos de fluido: cada câmbio pede o seu."
+      ]
+    },
+    {
+      "id": "sinais",
+      "title": "3. Sinais de alerta no teste de rodagem",
+      "paragraphs": [
+        "Teste o carro frio e depois de aquecido, porque alguns sintomas aparecem só numa das condições. Trancos nas trocas, demora para engatar ao sair do P ou do R, rotação subindo sem o carro ganhar velocidade na mesma proporção (patinagem), ruídos e vibrações são sinais para investigar com um especialista antes de decidir.",
+        "Observe também as trocas em subida, em reduções para ultrapassagem e no anda e para do trânsito, situação comum no Centro, no Portão e nos demais bairros de Curitiba. Um câmbio saudável troca de forma quase imperceptível; se você precisa prestar atenção em cada troca, algo merece diagnóstico."
+      ]
+    },
+    {
+      "id": "manual",
+      "title": "4. Manual do proprietário manda no intervalo",
+      "paragraphs": [
+        "Não existe um número único de quilometragem que sirva para todos os câmbios. O intervalo e o procedimento corretos estão no manual do proprietário daquela versão, e o uso severo — trânsito pesado diário, reboque, muita subida — pode antecipar a manutenção. Desconfie de regra genérica de internet aplicada ao seu modelo sem conferir o manual.",
+        "Depois da compra, registre cada troca no histórico do carro. Esse cuidado protege o câmbio, ajuda o próximo diagnóstico e pesa a seu favor numa futura revenda, porque mostra que o conjunto mais sensível do seminovo foi tratado com critério."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Leve o câmbio para a sua lista de compra",
+      "paragraphs": [
+        "Monte a verificação completa: histórico de revisões e do óleo do câmbio, teste frio e quente, vistoria cautelar para procedência e estrutura, consulta de recall pelo chassi e documentos da transferência no Paraná. Com esse conjunto, a decisão deixa de ser impressão e vira verificação.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você avalia os seminovos automáticos do estoque atual, pode dar o seu usado na troca e tira dúvidas sobre histórico e manutenção de cada veículo. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Óleo do câmbio automático precisa trocar?",
+      "a": "Sim, conforme o manual do proprietário daquela versão. O fluido degrada com uso e calor, e a troca no prazo protege um dos conjuntos mais caros do carro."
+    },
+    {
+      "q": "Óleo de câmbio escuro significa câmbio condenado?",
+      "a": "Não necessariamente, mas é sinal de fluido vencido e manutenção atrasada. Investigue o histórico, teste o carro frio e quente e peça diagnóstico antes de decidir."
+    },
+    {
+      "q": "Quais sinais de câmbio pedem atenção no test drive?",
+      "a": "Trancos nas trocas, demora para engatar, patinagem, ruídos e vibrações, tanto com o carro frio quanto aquecido. Câmbio saudável troca de forma quase imperceptível."
+    },
+    {
+      "q": "Posso usar qualquer óleo no câmbio automático?",
+      "a": "Não. Cada tipo de câmbio pede fluido com especificação própria do fabricante. Usar o produto errado pode causar o problema que a manutenção queria evitar."
+    },
+    {
+      "q": "Onde vejo seminovos automáticos em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "carro-automatico-ou-manual-curitiba",
+    "manutencao-preventiva-seminovo-revisao-freios-suspensao-curitiba",
+    "checklist-comprar-carro-usado-curitiba"
+  ],
+  "videos": [
+    {
+      "id": "qgwmmtjUeqI",
+      "title": "Parece cafezinho, mas é o ÓLEO DO CÂMBIO! #shorts"
+    }
+  ]
+},
+{
+  "slug": "carro-7-lugares-familia-grande-curitiba-o-que-avaliar",
+  "title": "Carro de 7 lugares para família grande em Curitiba: o que avaliar no seminovo",
+  "description": "Carro de 7 lugares seminovo em Curitiba: espaço real da terceira fileira, porta-malas, consumo, segurança e custo total para a família grande.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "readingMinutes": 6,
+  "answer": "Para uma família grande em Curitiba, o carro de 7 lugares seminovo certo é o que acomoda a terceira fileira com segurança de verdade, mantém porta-malas útil com todos os bancos em uso e cabe no custo total da família. Teste com quem vai viajar, confira cintos e Isofix em todas as fileiras e compare consumo e manutenção antes de decidir só pelo número de lugares.",
+  "image": "/images/editorial/carro-7-lugares-familia-grande-curitiba-o-que-avaliar.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, loja de compra, venda e troca de veículos",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Terceira fileira real",
+    "Porta-malas útil",
+    "Custo total da família"
+  ],
+  "sections": [
+    {
+      "id": "espaco",
+      "title": "1. Sete lugares no papel nem sempre são sete lugares de verdade",
+      "paragraphs": [
+        "Em muitos modelos, a terceira fileira serve bem para crianças e trajetos curtos, mas aperta adultos em viagem longa. Antes de comprar, sente na terceira fileira com o banco da frente na posição de quem dirige, confira espaço para pernas e cabeça e veja como é o acesso: banco que dobra com facilidade faz diferença no uso diário com criança no colo e mochila na mão.",
+        "Leve a família no teste, se possível. O uso real em Curitiba — escola, mercado, visita aos avós no fim de semana e a viagem para o litoral paranaense — mostra em minutos o que a ficha técnica não conta."
+      ]
+    },
+    {
+      "id": "seguranca",
+      "title": "2. Segurança em todas as fileiras",
+      "paragraphs": [
+        "Confira cinto de três pontos e apoio de cabeça em todos os lugares, inclusive na terceira fileira, e onde ficam os pontos Isofix para cadeirinhas. Nem todo modelo tem Isofix atrás; se a sua rotina tem duas cadeirinhas e um adulto na terceira fileira, esse detalhe muda a escolha.",
+        "Observe também airbags de cortina que alcançam a última fileira e a facilidade de instalar a cadeirinha sem bloquear o acesso dos demais. Segurança de família grande é o conjunto funcionando junto, não um item isolado da lista de equipamentos."
+      ],
+      "bullets": [
+        "Cinto de três pontos e apoio de cabeça em todos os lugares.",
+        "Confira onde ficam os pontos Isofix de cada fileira.",
+        "Airbags de cortina devem alcançar a terceira fileira.",
+        "Teste o acesso à última fileira com cadeirinha instalada."
+      ]
+    },
+    {
+      "id": "portamalas",
+      "title": "3. Porta-malas com os sete lugares em uso",
+      "paragraphs": [
+        "O número que importa é o porta-malas que sobra com a terceira fileira levantada, porque é assim que a família grande viaja. Carrinho de bebê, mala de fim de semana e compra do mês precisam caber sem empilhar bagagem sobre os passageiros, o que é desconfortável e inseguro.",
+        "Se o espaço ficar curto, avalie com honestidade: um bagageiro de teto resolve viagens pontuais, mas não substitui porta-malas no dia a dia. Compare exemplares com a terceira fileira em uso, não rebatida, para decidir pelo uso real."
+      ]
+    },
+    {
+      "id": "custo",
+      "title": "4. Consumo, manutenção e custo total",
+      "paragraphs": [
+        "Carro maior e mais pesado tende a consumir mais e a pedir pneus, freios e suspensão de custo mais alto. Compare o consumo urbano na tabela do Programa Brasileiro de Etiquetagem Veicular do Inmetro, sempre na mesma versão e motorização, e some IPVA, seguro e revisões ao orçamento anual da família.",
+        "Um seminovo de 7 lugares bem cuidado costuma entregar muito espaço por um custo total menor que um zero km equivalente, porque já passou pela fase mais forte da desvalorização. Use a tabela Fipe como referência de preço médio do modelo e ano, lembrando que estado, histórico e quilometragem fazem o exemplar real variar."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Verifique o exemplar, não só o modelo",
+      "paragraphs": [
+        "Escolhido o modelo, verifique aquele carro: histórico de revisões, vistoria cautelar, consulta de recall pelo chassi, pneus e documentos da transferência no Paraná. Família grande não pode ficar sem carro por surpresa mecânica; histórico organizado é parte da compra.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você compara os seminovos do estoque atual, pode dar o seu usado na troca e testa espaço e terceira fileira com calma. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258 e já pergunte pelos modelos de 7 lugares do estoque."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Carro de 7 lugares serve para adultos na terceira fileira?",
+      "a": "Depende do modelo. Em muitos, a terceira fileira é melhor para crianças e trajetos curtos. Sente nela com o banco da frente ajustado e teste com a família antes de comprar."
+    },
+    {
+      "q": "O que conferir de segurança num seminovo de 7 lugares?",
+      "a": "Cinto de três pontos e apoio de cabeça em todos os lugares, pontos Isofix por fileira, airbags de cortina até a última fileira e acesso fácil com cadeirinha instalada."
+    },
+    {
+      "q": "Quanto porta-malas sobra com sete lugares em uso?",
+      "a": "Varia muito por modelo e é o número que importa para a família grande. Compare exemplares com a terceira fileira levantada, pensando em carrinho, malas e compras."
+    },
+    {
+      "q": "Carro de 7 lugares gasta muito mais?",
+      "a": "Tende a consumir mais e ter pneus, freios e suspensão mais caros. Compare o consumo no Inmetro e some IPVA, seguro e revisões ao custo total anual."
+    },
+    {
+      "q": "Onde vejo seminovos para família grande em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. Pergunte pelos 7 lugares pelo WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "suv-ou-hatch-familia-curitiba",
+    "seminovo-ou-zero-km-custo-total-curitiba",
+    "checklist-comprar-carro-usado-curitiba"
+  ],
+  "videos": []
 }
 ];
