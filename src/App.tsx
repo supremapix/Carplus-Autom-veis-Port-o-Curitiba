@@ -7,6 +7,8 @@ import { FloatingActions } from './components/layout/FloatingActions';
 import { BottomNavMobile } from './components/layout/BottomNavMobile';
 import { initAnalyticsListeners } from './lib/analytics';
 
+import { LocalCars } from './pages/LocalCars';
+import { localPages } from './data/local-areas';
 import { Home } from './pages/Home';
 import { Estoque } from './pages/Estoque';
 import { Veiculo } from './pages/Veiculo';
@@ -84,6 +86,7 @@ export function AppContent() {
         <main id="main-content" className="flex-1 w-full max-w-full overflow-x-clip pb-16 lg:pb-0">
           <Routes>
             <Route path="/" element={<Home />} />
+            {localPages.map(page => <Route key={page.route} path={page.route} element={<LocalCars page={page} />} />)}
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogArticle />} />
             <Route path="/estoque" element={<Estoque />} />

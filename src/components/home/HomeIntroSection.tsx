@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { ShieldCheck, RefreshCw, Banknote, MapPin, CheckCircle2 } from 'lucide-react';
 import { Container } from '../ui/Container';
 
@@ -22,6 +23,12 @@ export function HomeIntroSection() {
           <p className="text-base sm:text-lg text-[#444444] font-medium leading-relaxed max-w-3xl mx-auto">
             A <strong className="text-[#121212]">Carplus Autos</strong> é uma empresa de compra e venda de veículos localizada no bairro <strong className="text-[#121212]">Portão, em Curitiba</strong>. Oferecemos estoque de veículos seminovos selecionados e periciados, compra à vista sujeita à avaliação, avaliação justa para troca de carros, financiamento em até 60x e consignação segura.
           </p>
+
+          <div className="flex flex-wrap justify-center gap-3">
+            <Link data-track-location="home-compra-venda" className="rounded-xl bg-[#121212] px-5 py-3 font-bold text-white focus-visible:outline-2 focus-visible:outline-offset-4" to="/estoque">Ver carros disponíveis</Link>
+            <Link data-track-location="home-compra-venda" className="rounded-xl bg-[#f59c00] px-5 py-3 font-bold text-[#121212] focus-visible:outline-2 focus-visible:outline-offset-4" to="/venda-seu-carro">Avaliar meu carro</Link>
+          </div>
+          <Link className="inline-block py-2 font-semibold underline" to="/carros-seminovos-portao-curitiba">Comprar ou vender carro no Portão: guia da loja</Link>
 
           {/* Grid de Serviços Confirmados */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 text-left">

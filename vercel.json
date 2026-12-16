@@ -1,6 +1,18 @@
 {
   "rewrites": [
     {
+      "source": "/carros-seminovos-portao-curitiba",
+      "destination": "/carros-seminovos-portao-curitiba/index.html"
+    },
+    {
+      "source": "/carros-curitiba-bairros",
+      "destination": "/carros-curitiba-bairros/index.html"
+    },
+    {
+      "source": "/carros-regiao-metropolitana-curitiba",
+      "destination": "/carros-regiao-metropolitana-curitiba/index.html"
+    },
+    {
       "source": "/blog",
       "destination": "/blog/index.html"
     },
