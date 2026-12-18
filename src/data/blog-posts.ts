@@ -2105,5 +2105,239 @@ export const blogPosts: BlogPost[] = [
     "checklist-comprar-carro-usado-curitiba"
   ],
   "videos": []
+},
+{
+  "slug": "ar-condicionado-do-seminovo-o-que-testar-curitiba",
+  "title": "Ar-condicionado do seminovo: o que testar antes de comprar em Curitiba",
+  "description": "Ar-condicionado de seminovo em Curitiba: como testar o ar gelado e o quente, cheiros e ruídos que denunciam problema e o que somar ao orçamento antes de comprar.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "readingMinutes": 6,
+  "answer": "Teste o ar-condicionado do seminovo com o carro parado e em movimento: ligue no frio máximo e confira se o ar gela em poucos minutos, alterne para o ar quente, varie as velocidades do ventilador e ouça ruídos ao ligar o compressor. Cheiro de mofo, ar que só gela andando e ruído ao acoplar são sinais para pedir diagnóstico e somar o reparo ao orçamento antes de fechar.",
+  "image": "/images/editorial/ar-condicionado-do-seminovo-o-que-testar-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, com veículos seminovos em exposição",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Ar frio e quente",
+    "Sem cheiro de mofo",
+    "Compressor sem ruído"
+  ],
+  "sections": [
+    {
+      "id": "teste-frio",
+      "title": "1. O teste do ar frio: minutos que revelam o sistema",
+      "paragraphs": [
+        "Com o motor ligado e o carro parado, coloque o ar-condicionado no frio máximo, com a recirculação ligada, e observe: em poucos minutos o ar que sai das bocas precisa estar claramente gelado, e não só fresco. Um sistema saudável mantém esse frio com o carro parado no anda e para; se o ar só gela quando o carro está andando em velocidade, algo no sistema merece investigação.",
+        "Repita a observação depois de alguns minutos de teste de rodagem, em subidas e no trânsito do Centro, no Portão e nos demais bairros de Curitiba. Ar que gela no começo e perde força com o uso indica que o problema aparece justamente na condição real de uso, e não na vitrine."
+      ]
+    },
+    {
+      "id": "ar-quente",
+      "title": "2. Ar quente também faz parte do teste",
+      "paragraphs": [
+        "Muita gente só testa o frio, mas em Curitiba o ar quente é usado boa parte do ano. Com o motor aquecido, alterne o comando para o quente máximo e confira se o ar esquenta de forma uniforme e sem cheiro estranho. Falha no ar quente pode indicar problema no sistema de arrefecimento do motor, que é bem mais sério que um simples desconforto.",
+        "Aproveite e teste o desembaçador do para-brisa e do vidro traseiro. Visibilidade embaçada em manhã fria e chuvosa é questão de segurança, e esses itens entram na mesma rodada de verificação elétrica do exemplar."
+      ]
+    },
+    {
+      "id": "cheiros-ruidos",
+      "title": "3. Cheiros e ruídos que denunciam problema",
+      "paragraphs": [
+        "Cheiro de mofo ao ligar o ar costuma indicar sujeira acumulada no sistema de ventilação e no filtro de cabine, item de manutenção relativamente simples, mas que precisa entrar na conta e no combinado da negociação. Já cheiro adocicado dentro do carro pede atenção redobrada, porque pode estar ligado ao sistema de arrefecimento.",
+        "Ao ligar o ar, ouça o acoplamento do compressor: um estalo único é normal, mas ruídos repetidos, chiados ou vibração nova com o ar ligado são sinais para diagnóstico com especialista antes de decidir. Ventilador que só funciona em uma velocidade também entra na lista."
+      ],
+      "bullets": [
+        "Ar gelado em poucos minutos, com o carro parado e em movimento.",
+        "Ar quente uniforme e sem cheiro estranho.",
+        "Sem cheiro de mofo persistente ao ligar a ventilação.",
+        "Compressor acopla sem ruídos repetidos, chiados ou vibração nova.",
+        "Ventilador funciona em todas as velocidades e desembaçadores operam."
+      ]
+    },
+    {
+      "id": "orcamento",
+      "title": "4. Sem registro, some a revisão do ar ao orçamento",
+      "paragraphs": [
+        "Pergunte pelo histórico: troca do filtro de cabine, higienização do sistema e eventuais reparos no compressor ou no condensador, sempre com data e quilometragem quando houver registro. Cada modelo tem o seu tipo de gás e o seu procedimento, conforme o manual do proprietário; completar gás sem investigar a causa não resolve vazamento e costuma virar gasto repetido.",
+        "Se não houver histórico, não descarte o carro automaticamente, mas trate a revisão do sistema como item dos primeiros meses e combine isso por escrito. O que não dá é descobrir o problema no primeiro dia de calor ou na primeira viagem com a família."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Junte o ar à verificação completa do seminovo",
+      "paragraphs": [
+        "O ar-condicionado entra na mesma lista da compra consciente: histórico de revisões, teste de rodagem frio e quente, vistoria cautelar de procedência e estrutura, consulta de recall pelo chassi e documentos da transferência no Paraná. Conforto térmico parece detalhe até o dia em que falta — e é justamente por isso que ele se testa antes, e não depois da assinatura.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você testa os seminovos do estoque atual com calma, pode dar o seu usado na troca e tira dúvidas sobre histórico e manutenção de cada veículo. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Como testar o ar-condicionado de um seminovo?",
+      "a": "Ligue no frio máximo com o carro parado e confira se gela em poucos minutos; depois teste em movimento, alterne para o ar quente com o motor aquecido, varie as velocidades do ventilador e ouça o compressor ao acoplar."
+    },
+    {
+      "q": "Ar que só gela com o carro andando é problema?",
+      "a": "É um sinal de alerta. Um sistema saudável mantém o frio também com o carro parado. Peça diagnóstico antes de decidir e some o eventual reparo ao orçamento."
+    },
+    {
+      "q": "Cheiro de mofo no ar-condicionado é grave?",
+      "a": "Geralmente indica sujeira no sistema de ventilação e no filtro de cabine, manutenção relativamente simples, mas que deve entrar na negociação. Cheiro adocicado pede investigação do arrefecimento."
+    },
+    {
+      "q": "Completar o gás do ar resolve o problema?",
+      "a": "Não, se houver vazamento ou outro defeito. O gás correto e o procedimento são os do manual daquele modelo, e a causa precisa ser investigada para o gasto não se repetir."
+    },
+    {
+      "q": "Onde testo seminovos com calma em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "manutencao-preventiva-seminovo-revisao-freios-suspensao-curitiba",
+    "checklist-comprar-carro-usado-curitiba",
+    "cambio-automatico-oleo-manutencao-seminovo-curitiba"
+  ],
+  "videos": []
+},
+{
+  "slug": "carro-para-idosos-mobilidade-curitiba-o-que-avaliar",
+  "title": "Carro para idosos e mobilidade em Curitiba: o que avaliar no seminovo",
+  "description": "Seminovo para idosos e pessoas com mobilidade reduzida em Curitiba: altura de acesso, portas, câmbio automático, direção leve, sensores e custo total.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "readingMinutes": 6,
+  "answer": "O melhor seminovo para uma pessoa idosa ou com mobilidade reduzida é o que se entra e sai sem esforço: assoalho e banco em altura confortável, portas que abrem bem, câmbio automático, direção leve e boa visibilidade. Teste entrar, sair, ajustar banco e cinto e colocar compras no porta-malas com a própria pessoa que vai usar o carro, antes de olhar preço e ano.",
+  "image": "/images/editorial/carro-para-idosos-mobilidade-curitiba-o-que-avaliar.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, loja de compra, venda e troca de veículos",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Entrar e sair fácil",
+    "Câmbio automático",
+    "Direção leve"
+  ],
+  "sections": [
+    {
+      "id": "acesso",
+      "title": "1. Entrar e sair do carro é o primeiro teste",
+      "paragraphs": [
+        "Para quem tem mobilidade reduzida, o esforço de entrar e sair se repete várias vezes por dia e pesa mais que qualquer item de acabamento. Carros muito baixos exigem agachar e levantar com esforço; picapes e SUVs muito altos exigem degrau e impulso. O ponto certo costuma estar no meio: banco em altura próxima à de uma cadeira, assoalho plano e soleira que não obriga a levantar demais a perna.",
+        "Teste com a pessoa que vai usar o carro: sentar, girar as pernas para dentro, sair e repetir do lado do passageiro. Portas traseiras que abrem em ângulo amplo facilitam acompanhar um familiar idoso e instalar apoio com segurança."
+      ]
+    },
+    {
+      "id": "comandos",
+      "title": "2. Comandos que cansam menos: câmbio, direção e freio",
+      "paragraphs": [
+        "O câmbio automático elimina o esforço repetido da embreagem no anda e para do trânsito de Curitiba e reduz o cansaço em trajetos curtos e frequentes, como farmácia, mercado e consultas. Direção com assistência elétrica costuma ser mais leve em manobras de estacionamento, situação em que o esforço no volante mais aparece.",
+        "Confira também a altura e o peso do pedal de freio, a posição dos comandos de vidro e trava e se o painel é legível sem esforço. Botões grandes e comandos no lugar esperado valem mais, nesse perfil, que uma tela cheia de menus."
+      ],
+      "bullets": [
+        "Banco em altura de cadeira e soleira baixa para entrar e sair.",
+        "Portas com abertura ampla, inclusive as traseiras.",
+        "Câmbio automático para o anda e para sem embreagem.",
+        "Direção leve em manobra e painel fácil de ler.",
+        "Teste entrar, sair e ajustar banco e cinto com quem vai usar."
+      ]
+    },
+    {
+      "id": "visibilidade",
+      "title": "3. Visibilidade e ajudas para manobrar",
+      "paragraphs": [
+        "Boa visibilidade é segurança: área envidraçada ampla, colunas que não escondem pedestres nos cruzamentos e espelhos grandes reduzem o esforço de girar o pescoço, movimento que pode ser limitado para muita gente. Câmera de ré e sensores de estacionamento ajudam de verdade nesse perfil e merecem ser testados no exemplar, não só lidos na ficha.",
+        "À noite, confira a iluminação dos comandos e do painel e o estado dos faróis. Em Curitiba, com chuva e neblina frequentes no inverno, farol fraco e palheta vencida viram esforço e risco ao mesmo tempo."
+      ]
+    },
+    {
+      "id": "adaptacao",
+      "title": "4. Quando a necessidade pede adaptação ou isenção",
+      "paragraphs": [
+        "Se a pessoa precisa de adaptação veicular — como comandos manuais ou outras soluções para dirigir com segurança —, o caminho correto é o laudo e a avaliação pelos canais oficiais: a habilitação especial e as adaptações seguem regras do órgão de trânsito, e eventuais isenções de impostos para pessoa com deficiência têm critérios e processo próprios nos órgãos fazendários. Nada disso se resolve na loja, e nenhuma promessa nesse sentido deve ser aceita sem confirmação oficial.",
+        "O papel da compra, nesses casos, é escolher um modelo que aceite bem a adaptação prevista e tenha rede de manutenção conhecida. Confirme as regras atuais no Detran-PR e nos órgãos oficiais antes de decidir, porque critérios e documentos mudam."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Custo total e verificação do exemplar",
+      "paragraphs": [
+        "Some IPVA, seguro, revisões e pneus ao orçamento anual e compare o consumo urbano na tabela do Programa Brasileiro de Etiquetagem Veicular do Inmetro, sempre na mesma versão e motorização. Um seminovo bem cuidado entrega conforto e equipamentos de categoria superior por custo total menor que um zero km equivalente, porque já passou pela fase mais forte da desvalorização — use a tabela Fipe como referência do modelo e ano.",
+        "Verifique aquele exemplar: histórico de revisões, vistoria cautelar, consulta de recall pelo chassi e documentos da transferência no Paraná. Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você testa acesso, comandos e visibilidade com calma nos seminovos do estoque atual e pode dar o seu usado na troca. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual o melhor tipo de carro para uma pessoa idosa?",
+      "a": "O que ela entra e sai sem esforço: banco em altura próxima à de uma cadeira, soleira baixa, portas amplas, câmbio automático, direção leve e boa visibilidade. O teste prático com a própria pessoa decide."
+    },
+    {
+      "q": "Carro alto ou baixo: qual cansa menos?",
+      "a": "Nenhum extremo. Muito baixo exige agachar e levantar; muito alto exige degrau e impulso. Modelos com assoalho e banco em altura intermediária costumam cansar menos no uso diário."
+    },
+    {
+      "q": "Câmbio automático ajuda quem tem mobilidade reduzida?",
+      "a": "Ajuda, porque elimina o esforço repetido da embreagem no anda e para e reduz o cansaço em trajetos curtos e frequentes. Some direção leve e comandos acessíveis ao teste."
+    },
+    {
+      "q": "Carro para pessoa com deficiência tem isenção de imposto?",
+      "a": "Pode haver isenções com critérios e processo próprios nos órgãos oficiais, além de regras de habilitação especial no órgão de trânsito. Confirme as condições atuais no Detran-PR e nos órgãos fazendários antes de decidir; a loja não concede isenção."
+    },
+    {
+      "q": "Onde testo seminovos para idosos em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. Teste acesso e comandos pelo WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    },
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "carro-automatico-ou-manual-curitiba",
+    "carro-7-lugares-familia-grande-curitiba-o-que-avaliar",
+    "checklist-comprar-carro-usado-curitiba"
+  ],
+  "videos": []
 }
 ];
