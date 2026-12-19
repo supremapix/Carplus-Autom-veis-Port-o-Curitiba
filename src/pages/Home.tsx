@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import { guideRoute } from '../data/local-areas';
 import { BlogPreview } from '../components/blog/BlogPreview';
 import { Hero } from '../components/home/Hero';
 import { HomeIntroSection } from '../components/home/HomeIntroSection';
@@ -69,6 +71,20 @@ export function Home() {
       <LocationSection />
 
       {/* 10. FAQ Tira-Dúvidas */}
+      <section className="mx-auto max-w-6xl px-4 py-10 sm:px-7" aria-labelledby="guias-de-compra-e-venda">
+        <h2 id="guias-de-compra-e-venda" className="font-display text-2xl font-bold sm:text-3xl">Guias para comprar, vender e chegar à loja</h2>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            [guideRoute('comprar-seminovo'), 'Comprar um seminovo'],
+            [guideRoute('vender-ou-trocar-carro'), 'Vender ou trocar meu carro'],
+            ['/carros-curitiba-bairros', 'Bairros de Curitiba'],
+            [guideRoute('vilas-e-nomes-populares'), 'Vilas e nomes populares'],
+            ['/carros-regiao-metropolitana-curitiba', 'Cidades da Grande Curitiba'],
+            [guideRoute('onibus-para-carplus-no-portao'), 'Chegar de ônibus ao Portão'],
+          ].map(([url, label]) => <Link key={url} to={url} className="flex min-h-12 items-center rounded-xl border border-neutral-200 px-4 py-3 font-semibold underline hover:border-[#f59c00] focus-visible:outline-2">{label}</Link>)}
+        </div>
+      </section>
+
       <HomeFAQ />
 
       <InstagramFeed />
