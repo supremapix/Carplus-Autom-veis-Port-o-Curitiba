@@ -86,9 +86,7 @@ export function AppContent() {
         <main id="main-content" className="flex-1 w-full max-w-full overflow-x-clip pb-16 lg:pb-0">
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path={localPages[0].route} element={<LocalCars page={localPages[0]} />} />
-            <Route path={localPages[1].route} element={<LocalCars page={localPages[1]} />} />
-            <Route path={localPages[2].route} element={<LocalCars page={localPages[2]} />} />
+            {localPages.map(page => <Route key={page.route} path={page.route} element={<LocalCars page={page} />} />)}
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogArticle />} />
             <Route path="/estoque" element={<Estoque />} />
