@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { citySource, metroSource, localPages, regions, metro, type LocalPage } from '../data/local-areas';
+import { citySource, metroSource, localPages, regions, metro, guideRoute, type LocalPage } from '../data/local-areas';
 import { buildBreadcrumbJsonLd, buildGlobalDealerJsonLd } from '../lib/seo';
 import { buildWhatsAppLink } from '../lib/whatsapp';
 import { SeoHead } from '../components/ui/SeoHead';
@@ -26,6 +26,31 @@ export function localJsonLd(page: LocalPage) {
 export function LocalCars({ page }: { page: LocalPage }) {
   const isCity = page.route === localPages[1].route;
   const isMetro = page.route === localPages[2].route;
+  const groups = page.group === 'popular' ? ['vila'] : page.group === 'onibus' ? ['linha'] : [];
+  const hubSlugs = ['comprar-seminovo', 'vender-ou-trocar-carro', 'vilas-e-nomes-populares', 'onibus-para-carplus-no-portao'];
+  const related: Record<string, string[]> = {
+    'fazendinha-curitiba': ['vila-rigoni-fazendinha', 'linha-611-fazendinha-portao'],
+    'novo-mundo-curitiba': ['vila-formosa-novo-mundo', 'linha-203-santa-candida-capao-raso'],
+    'capao-raso-curitiba': ['linha-203-santa-candida-capao-raso'],
+    'vila-rigoni-fazendinha': ['fazendinha-curitiba', 'linha-611-fazendinha-portao'],
+    'vila-formosa-novo-mundo': ['novo-mundo-curitiba'],
+    'araucaria-pr': ['linha-h12-araucaria-portao'],
+    'linha-h12-araucaria-portao': ['araucaria-pr'],
+    'linha-611-fazendinha-portao': ['fazendinha-curitiba'],
+    'linha-203-santa-candida-capao-raso': ['capao-raso-curitiba'],
+  };
+  const specific = related[page.route.split('/').pop() || ''] || [];
+  const guides = localPages.filter(item => item !== page && (
+    item.route === localPages[0].route || item.route === localPages[1].route || item.route === localPages[2].route ||
+    hubSlugs.some(slug => item.route === guideRoute(slug)) ||
+    specific.some(slug => item.route === guideRoute(slug)) ||
+    (item.group && groups.includes(item.group))
+  ));
+  const area = (name: string, group: 'bairro' | 'municipio') => {
+    const guide = localPages.find(p => p.locality === name && p.group === group);
+    return guide ? <Link className="font-semibold underline" to={guide.route}>{name}</Link> :
+      group === 'municipio' && name === 'Curitiba' ? <Link className="font-semibold underline" to={localPages[1].route}>{name}</Link> : name;
+  };
   const action = (intent: string) => buildWhatsAppLink('Olá! Vim pelo site da Carplus Autos. ' + intent + '\n\n' + site + page.route);
   const button = 'inline-flex min-h-12 items-center justify-center rounded-xl px-5 py-3 font-bold focus-visible:outline-2 focus-visible:outline-offset-4';
   return <div className="bg-white text-[#121212]">
@@ -60,7 +85,7 @@ export function LocalCars({ page }: { page: LocalPage }) {
         <h2 id="bairros-oficiais" className="text-2xl font-bold">Bairros oficiais de Curitiba por regional</h2>
         <p className="my-3">Campo Comprido aparece em duas regionais na divisão municipal, mas é um único bairro.</p>
         <div className="grid gap-3 sm:grid-cols-2">
-          {regions.map(([name, places]) => <section key={name} className="rounded-xl border border-neutral-200 p-4"><h3 className="font-bold">Regional {name}</h3><p className="mt-1">{places}.</p></section>)}
+          {regions.map(([name, places]) => <section key={name} className="rounded-xl border border-neutral-200 p-4"><h3 className="font-bold">Regional {name}</h3><p className="mt-1">{places.split(', ').map((place, i) => <React.Fragment key={place}>{i ? ', ' : ''}{area(place, 'bairro')}</React.Fragment>)}.</p></section>)}
         </div>
         <p className="mt-3"><a className="underline" href={citySource}>Fonte: Prefeitura de Curitiba</a></p>
         <h3 className="mt-6 text-xl font-bold">CIC e nomes populares</h3>
@@ -69,7 +94,7 @@ export function LocalCars({ page }: { page: LocalPage }) {
       {isMetro && <section className="mt-10" aria-labelledby="municipios-rmc">
         <h2 id="municipios-rmc" className="text-2xl font-bold">Os 29 municípios da Região Metropolitana de Curitiba</h2>
         <p className="mt-2">A lista é uma referência para planejar sua ida à loja em Curitiba e não indica lojas, retirada ou entrega nessas cidades.</p>
-        <ul className="my-4 grid grid-cols-2 gap-2 sm:grid-cols-3">{metro.split(', ').map(name => <li className="rounded-lg border border-neutral-200 px-3 py-2" key={name}>{name}</li>)}</ul>
+        <ul className="my-4 grid grid-cols-2 gap-2 sm:grid-cols-3">{metro.split(', ').map(name => <li className="rounded-lg border border-neutral-200 px-3 py-2" key={name}>{area(name, 'municipio')}</li>)}</ul>
         <a className="underline" href={metroSource}>Fonte: Agência de Assuntos Metropolitanos do Paraná</a>
         <h3 className="mt-6 text-xl font-bold">Planeje a saída pelo seu bairro</h3>
         <p className="mt-2">Escolha um ponto de partida e ajuste a rota para o seu endereço no mapa.</p>
@@ -79,9 +104,16 @@ export function LocalCars({ page }: { page: LocalPage }) {
           <a className="block py-1 text-sm underline" href={source}>Fonte municipal</a>
         </section>)}</div>
       </section>}
+      {page.sources && page.sources.length > 0 && <section className="mt-8" aria-labelledby="fontes-guia">
+        <h2 id="fontes-guia" className="text-xl font-bold">Referências e consultas oficiais</h2>
+        <ul className="mt-2 space-y-2">{page.sources.map(([label, url]) => <li key={url}><a className="inline-block py-1 underline" href={url}>{label}</a></li>)}</ul>
+      </section>}
+      {page.group === 'linha' && <p className="mt-6">
+        <a className="font-semibold underline" href={directions('Terminal Portão, Curitiba - PR')}>Planejar o trecho do Terminal Portão até a Carplus Autos</a>
+      </p>}
       <nav aria-label="Guias locais da Carplus Autos" className="mt-10 border-t border-neutral-200 pt-6">
         <h2 className="text-xl font-bold">Mais guias para negociar seu veículo</h2>
-        <ul className="mt-3 space-y-3">{localPages.filter(item => item !== page).map(item => <li key={item.route}><Link className="inline-block py-1 font-semibold underline" to={item.route}>{item.title}</Link></li>)}<li><Link className="inline-block py-1 font-semibold underline" to="/blog/checklist-comprar-carro-usado-curitiba">Checklist para comprar carro usado</Link></li></ul>
+        <ul className="mt-3 space-y-3">{guides.map(item => <li key={item.route}><Link className="inline-block py-1 font-semibold underline" to={item.route}>{item.title}</Link></li>)}<li><Link className="inline-block py-1 font-semibold underline" to="/blog/checklist-comprar-carro-usado-curitiba">Checklist para comprar carro usado</Link></li></ul>
       </nav>
     </div>
   </div>;
