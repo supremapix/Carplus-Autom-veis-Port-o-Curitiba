@@ -34,7 +34,7 @@ try {
 const template = await fs.readFile('dist/index.html', 'utf8');
 const pages = await Promise.all([
   { route: '/blog', title: BLOG_TITLE, description: BLOG_DESCRIPTION, image: await ogImageFor(blogPosts[0].image), type: 'website', imageSize: blogPosts[0].imageSize, imageAlt: blogPosts[0].imageAlt, jsonLd: buildBlogJsonLd() },
-  ...localPages.map(page => ({ ...page, title: localTitle(page), image: ogFallback, type: 'website', imageSize: { width: 1200, height: 630 }, imageAlt: 'Carplus Autos, loja no Portão em Curitiba', lastmod: '2026-12-16', jsonLd: localJsonLd(page) })),
+  ...localPages.map(page => ({ ...page, title: localTitle(page), image: ogFallback, type: 'website', imageSize: { width: 1200, height: 630 }, imageAlt: 'Carplus Autos, loja no Portão em Curitiba', lastmod: page.lastmod ?? '2026-12-16', jsonLd: localJsonLd(page) })),
   ...blogPosts.map(async post => ({ route: `/blog/${post.slug}`, title: `${post.title} | Carplus Autos`, description: post.description, image: await ogImageFor(post.image), type: 'article', imageSize: post.imageSize, imageAlt: post.imageAlt, jsonLd: buildBlogArticleJsonLd(post) })),
 ]);
 for (const page of pages) {
@@ -63,6 +63,20 @@ for (const page of pages) {
   console.log(`Pre-rendered ${page.route}`);
 }
 let sitemap = await fs.readFile('public/sitemap.xml', 'utf8');
+// Falhe o build se uma nova rota local estiver sem HTML útil ou sem regra de entrega.
+const localRewrites = JSON.parse(await fs.readFile('vercel.json', 'utf8')).rewrites;
+const guideRewrite = localRewrites.findIndex((r: { source: string; destination: string }) => r.source === '/guias-locais/:slug' && r.destination === '/guias-locais/:slug/index.html');
+const spaFallback = localRewrites.findIndex((r: { destination: string }) => r.destination === '/index.html');
+if (guideRewrite < 0 || spaFallback < 0 || guideRewrite >= spaFallback) throw new Error('Rotas dos guias locais precisam preceder o fallback para a home');
+if (new Set(pages.map(page => page.route)).size !== pages.length) throw new Error('Rotas duplicadas nos guias ou blog');
+for (const page of localPages) {
+  const html = await fs.readFile(path.join('dist', page.route, 'index.html'), 'utf8');
+  const h1 = html.match(/<h1\\b[^>]*>([\\s\\S]*?)<\\/h1>/g);
+  if (h1?.length !== 1 || !h1[0].includes(escape(page.title)) ||
+      !html.includes(`rel="canonical" href="${SITE_URL + page.route}"`) ||
+      !html.includes('href="/estoque"') || !html.includes('href="/venda-seu-carro"') ||
+      !html.includes('https://wa.me/5541988740258')) throw new Error(`HTML local incompleto: ${page.route}`);
+}
 const entries = pages.map(page => `<url><loc>${SITE_URL + page.route}</loc><lastmod>${('lastmod' in page ? page.lastmod : blogPosts.find(post => blogUrl(post) === SITE_URL + page.route)?.dateModified) || blogPosts[0].dateModified}</lastmod></url>`).join('\n  ');
 sitemap = sitemap.replace('</urlset>', `  <!-- Guias locais e blog: gerados a partir das fontes das páginas -->\n  ${entries}\n</urlset>`);
 await fs.writeFile('dist/sitemap.xml', sitemap);
