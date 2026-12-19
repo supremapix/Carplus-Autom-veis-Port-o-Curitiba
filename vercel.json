@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/guias-locais/:slug",
+      "destination": "/guias-locais/:slug/index.html"
+    },
+    {
       "source": "/carros-seminovos-portao-curitiba",
       "destination": "/carros-seminovos-portao-curitiba/index.html"
     },
