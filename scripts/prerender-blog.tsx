@@ -71,7 +71,7 @@ if (guideRewrite < 0 || spaFallback < 0 || guideRewrite >= spaFallback) throw ne
 if (new Set(pages.map(page => page.route)).size !== pages.length) throw new Error('Rotas duplicadas nos guias ou blog');
 for (const page of localPages) {
   const html = await fs.readFile(path.join('dist', page.route, 'index.html'), 'utf8');
-  const h1 = html.match(/<h1\\b[^>]*>([\\s\\S]*?)<\\/h1>/g);
+  const h1 = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/g);
   if (h1?.length !== 1 || !h1[0].includes(escape(page.title)) ||
       !html.includes(`rel="canonical" href="${SITE_URL + page.route}"`) ||
       !html.includes('href="/estoque"') || !html.includes('href="/venda-seu-carro"') ||
