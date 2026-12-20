@@ -2339,5 +2339,237 @@ export const blogPosts: BlogPost[] = [
     "checklist-comprar-carro-usado-curitiba"
   ],
   "videos": []
+},
+{
+  "slug": "garantia-de-seminovo-o-que-a-lei-cobre-curitiba",
+  "title": "Garantia de seminovo: o que a lei cobre na compra em loja em Curitiba",
+  "description": "Garantia de seminovo comprado em loja em Curitiba: o que o Código de Defesa do Consumidor cobre, prazos para reclamar de defeitos, garantia contratual por escrito e como documentar o problema.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "readingMinutes": 6,
+  "answer": "Quem compra seminovo em loja é consumidor protegido pelo Código de Defesa do Consumidor: defeito aparente ou oculto em bem durável pode ser reclamado em até 90 dias da entrega — ou do aparecimento do defeito, quando ele é oculto. Garantia extra da loja é contratual e só vale como está no termo escrito. Documente tudo: nota, termo de garantia, fotos e ordens de serviço.",
+  "image": "/images/editorial/garantia-de-seminovo-o-que-a-lei-cobre-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, com veículos seminovos em exposição",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "CDC: 90 dias p/ duráveis",
+    "Defeito oculto conta do aparecimento",
+    "Garantia extra só por escrito"
+  ],
+  "sections": [
+    {
+      "id": "garantia-legal",
+      "title": "1. A garantia que a lei já dá na compra em loja",
+      "paragraphs": [
+        "Comprar seminovo de uma loja é uma relação de consumo: a loja é a fornecedora e o comprador é o consumidor, com a proteção do Código de Defesa do Consumidor (Lei nº 8.078/1990). Isso vale mesmo quando o carro já teve outros donos — o que muda é o estado daquele exemplar, não o direito de reclamar de defeito.",
+        "A lei trata de vício do produto: defeito que torna o carro impróprio ao uso ou diminui o seu valor. Freio que falha, câmbio com defeito interno e problema elétrico recorrente entram nessa conversa; desgaste natural compatível com ano, quilometragem e preço, não. Por isso a vistoria e o teste antes da compra continuam indispensáveis."
+      ]
+    },
+    {
+      "id": "prazos",
+      "title": "2. Prazos: 90 dias e a regra do defeito oculto",
+      "paragraphs": [
+        "Para bens duráveis, como um automóvel, o prazo para reclamar de defeito aparente ou de fácil constatação é de 90 dias, contados da entrega do carro. Quando o defeito é oculto — aquele que só aparece com o uso, como um problema interno de câmbio —, o prazo começa a contar do momento em que o defeito aparece.",
+        "Passado o prazo sem reclamação, o direito de reclamar daquele defeito decai. Na prática: notou algo estranho, comunique a loja por escrito o quanto antes, com data, e guarde a resposta. Reclamação registrada dentro do prazo é o que protege o consumidor depois."
+      ],
+      "bullets": [
+        "Defeito aparente em bem durável: reclamação em até 90 dias da entrega.",
+        "Defeito oculto: os 90 dias contam do aparecimento do defeito.",
+        "Comunique por escrito, com data, e guarde a resposta da loja.",
+        "Guarde nota fiscal, contrato, termo de garantia e ordens de serviço."
+      ]
+    },
+    {
+      "id": "garantia-contratual",
+      "title": "3. Garantia da loja: só vale o que está no termo",
+      "paragraphs": [
+        "Além da garantia legal, a loja pode oferecer uma garantia contratual — por exemplo, cobertura de motor e câmbio por um período. Pelo Código de Defesa do Consumidor, essa garantia é complementar à legal, deve ser conferida por termo escrito e precisa deixar claro o que cobre, o prazo e as condições. Promessa só de boca não é termo de garantia.",
+        "Antes de fechar, peça o termo, leia o que está incluído e o que está fora, e confirme como acionar a garantia: onde o carro é avaliado, quem aprova o reparo e quais documentos levar. Nunca assuma que um item está coberto sem estar escrito — e desconfie de quem promete cobertura total sem documento."
+      ]
+    },
+    {
+      "id": "como-reclamar",
+      "title": "4. Defeito apareceu: o passo a passo para resolver",
+      "paragraphs": [
+        "Pare de rodar com o carro se o defeito afetar a segurança, registre o problema com fotos, vídeo e descrição datada e comunique a loja por escrito. A loja tem o prazo legal para sanar o vício; se não resolver, o consumidor pode exigir, conforme o caso previsto em lei, a substituição do produto, a devolução do valor ou o abatimento proporcional do preço.",
+        "Sem acordo, os caminhos oficiais são o Procon do Paraná e o Juizado Especial Cível. Leve nota, contrato, termo de garantia, registros da comunicação e laudos ou ordens de serviço de avaliações técnicas. Documento organizado decide a maioria dessas disputas."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Garantia não substitui a verificação antes de comprar",
+      "paragraphs": [
+        "A melhor garantia é precisar menos dela: histórico de revisões, vistoria cautelar de procedência e estrutura, consulta de recall pelo chassi, teste de rodagem e documentos da transferência no Paraná reduzem o risco antes da assinatura. Pergunte também, por escrito, o que a loja verificou naquele exemplar.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você avalia os seminovos do estoque atual com calma, pode dar o seu usado na troca e tira dúvidas sobre documentação e termos antes de fechar. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Seminovo comprado em loja tem garantia por lei?",
+      "a": "Sim. A compra em loja é relação de consumo protegida pelo Código de Defesa do Consumidor. Para defeito em bem durável, o prazo de reclamação é de 90 dias da entrega — ou do aparecimento, no caso de defeito oculto."
+    },
+    {
+      "q": "Qual o prazo para reclamar de defeito oculto no seminovo?",
+      "a": "90 dias contados do momento em que o defeito aparece, porque antes disso ele não podia ser constatado. Comunique a loja por escrito assim que notar o problema e guarde o registro."
+    },
+    {
+      "q": "Garantia de motor e câmbio vale sem papel?",
+      "a": "Garantia contratual da loja deve ser conferida por termo escrito, dizendo o que cobre, o prazo e as condições. Promessa verbal não substitui o termo — peça o documento antes de fechar."
+    },
+    {
+      "q": "A loja não resolveu o defeito. O que fazer?",
+      "a": "Registre tudo e, sem acordo, procure o Procon do Paraná ou o Juizado Especial Cível com nota, contrato, termo de garantia, comunicações e laudos. A lei prevê, conforme o caso, substituição, devolução do valor ou abatimento do preço."
+    },
+    {
+      "q": "Onde compro seminovo com documentação clara em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Código de Defesa do Consumidor — Lei nº 8.078/1990 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "vistoria-cautelar-carro-usado-curitiba",
+    "documentos-transferencia-veiculo-parana",
+    "checklist-comprar-carro-usado-curitiba"
+  ],
+  "videos": []
+},
+{
+  "slug": "custo-de-manter-suv-seminovo-curitiba",
+  "title": "Quanto custa manter um SUV seminovo em Curitiba: o cálculo completo",
+  "description": "Custo de manter um SUV seminovo em Curitiba: combustível pelo Inmetro, pneus maiores, revisões e peças, seguro, IPVA e a reserva mensal que evita susto no orçamento.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "readingMinutes": 6,
+  "answer": "Manter um SUV seminovo custa mais que manter um hatch equivalente em quase todos os itens: consome mais combustível, usa pneus maiores e mais caros, tem peças e revisões de categoria superior e costuma pagar seguro e IPVA maiores. Some combustível, pneus, revisões, seguro, IPVA e uma reserva mensal antes de comprar — o preço de compra é só a primeira linha do cálculo.",
+  "image": "/images/editorial/custo-de-manter-suv-seminovo-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, loja de compra, venda e troca de veículos",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Combustível pelo Inmetro",
+    "Pneus maiores custam mais",
+    "Reserva mensal obrigatória"
+  ],
+  "sections": [
+    {
+      "id": "combustivel",
+      "title": "1. Combustível: o peso e a altura aparecem no consumo",
+      "paragraphs": [
+        "SUV é mais alto, mais pesado e menos aerodinâmico que um hatch ou sedã equivalente — e isso aparece no consumo, principalmente na cidade, no anda e para de Curitiba. Compare os candidatos pela coluna urbana da tabela do Programa Brasileiro de Etiquetagem Veicular do Inmetro, sempre na mesma versão, motorização, câmbio e combustível.",
+        "Transforme o consumo em litros por mês com os seus trajetos reais entre bairros e região metropolitana. A diferença de 2 ou 3 km/l entre um SUV e um hatch, multiplicada pelos quilômetros do ano, costuma ser o maior item escondido da troca de categoria."
+      ]
+    },
+    {
+      "id": "pneus-revisoes",
+      "title": "2. Pneus, freios e revisões de categoria superior",
+      "paragraphs": [
+        "SUVs usam pneus de aro maior e perfil mais alto, que custam mais por unidade e são trocados em conjunto com alinhamento e balanceamento. Freios trabalham com mais peso, e peças de suspensão e transmissão — ainda mais nas versões 4x4 ou automáticas — seguem o preço da categoria, não o do carro compacto.",
+        "Peça o histórico de revisões daquele exemplar e confirme no manual os intervalos e itens previstos para a quilometragem atual. Um SUV com revisão grande vencendo pode custar, nos primeiros meses, o que parecia economia na compra."
+      ],
+      "bullets": [
+        "Combustível: compare pela coluna urbana do Inmetro, na versão exata.",
+        "Pneus: aro e medida do SUV custam mais; some o jogo ao cálculo anual.",
+        "Revisões: confira no manual o que vence na quilometragem atual.",
+        "Versões 4x4 e automáticas têm manutenção própria — some à parte."
+      ]
+    },
+    {
+      "id": "seguro-ipva",
+      "title": "3. Seguro e IPVA acompanham o valor do carro",
+      "paragraphs": [
+        "Seguro é cotado sobre o valor do veículo, o perfil do condutor e a região de circulação: SUV seminovo de valor maior tende a pagar prêmio maior que o hatch que ele substitui. Faça a cotação daquele modelo e ano antes de fechar, com o seu CEP e perfil — estimativa de outro carro não serve.",
+        "O IPVA é calculado sobre o valor venal do veículo, com a alíquota vigente no Paraná; consulte o valor do modelo na tabela de referência e o calendário na Secretaria da Fazenda do Paraná. Some ainda licenciamento e a taxa de transferência no ano da compra."
+      ]
+    },
+    {
+      "id": "reserva",
+      "title": "4. A reserva mensal que separa custo de susto",
+      "paragraphs": [
+        "Divida os gastos anuais previsíveis por doze — IPVA, seguro, revisões programadas e uma fração do jogo de pneus — e acrescente uma reserva para itens de desgaste e imprevistos: bateria, freios, suspensão e ar-condicionado. SUV sem reserva vira susto a cada manutenção; com reserva, é só custo planejado.",
+        "Compare esse custo mensal total com o do hatch ou sedã que você também avalia, usando a tabela Fipe como referência de valor dos dois. Muitas famílias descobrem nessa conta que o SUV um ou dois anos mais antigo, bem revisado, entrega o espaço que precisam com custo total menor que o SUV mais novo."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Quando o SUV seminovo vale a pena em Curitiba",
+      "paragraphs": [
+        "Vale quando o espaço, a altura de dirigir e a capacidade de carga fazem parte da rotina real — família grande, viagens frequentes, estrada de chão — e o custo mensal calculado cabe no orçamento com a reserva. Não vale quando a conta só fecha ignorando pneu, seguro e revisão.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você compara SUVs e outras categorias do estoque atual lado a lado, pode dar o seu usado na troca e monta o cálculo com calma antes de decidir. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Manter um SUV seminovo é muito mais caro que um hatch?",
+      "a": "É mais caro na soma dos itens: consumo maior na cidade, pneus de aro maior, peças e revisões da categoria e, em geral, seguro e IPVA maiores por causa do valor do carro. O cálculo item a item mostra quanto, no seu uso."
+    },
+    {
+      "q": "Como estimar o gasto de combustível de um SUV usado?",
+      "a": "Use a coluna urbana da tabela do Inmetro para a versão exata, multiplique pelos seus quilômetros mensais de cidade e estrada e converta em litros e reais. Consumo real varia com trânsito, carga e manutenção."
+    },
+    {
+      "q": "Pneu de SUV custa mais?",
+      "a": "Em geral, sim: aros maiores e medidas mais largas custam mais por unidade. Confira a medida daquele exemplar, o estado dos quatro pneus e some a troca ao custo do primeiro ano, se estiverem no fim da vida."
+    },
+    {
+      "q": "Quanto reservar por mês para um SUV seminovo?",
+      "a": "Some IPVA, seguro, revisões programadas e uma fração anual dos pneus, divida por doze e acrescente uma reserva para desgaste e imprevistos. O valor certo sai dos itens do seu carro e do seu uso, não de uma média genérica."
+    },
+    {
+      "q": "Onde comparo SUV seminovo com outras categorias em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Tabela Fipe: consulta de preços médios de veículos",
+      "url": "https://veiculos.fipe.org.br"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "suv-ou-hatch-familia-curitiba",
+    "consumo-carro-usado-cidade-estrada",
+    "pneus-do-seminovo-rodizio-alinhamento-balanceamento-curitiba"
+  ],
+  "videos": []
 }
 ];
