@@ -2571,5 +2571,237 @@ export const blogPosts: BlogPost[] = [
     "pneus-do-seminovo-rodizio-alinhamento-balanceamento-curitiba"
   ],
   "videos": []
+},
+{
+  "slug": "seguro-de-carro-usado-como-cotar-curitiba",
+  "title": "Seguro de carro usado: como cotar e o que a apólice cobre",
+  "description": "Seguro de carro usado em Curitiba: como cotar antes de fechar a compra, o que a apólice costuma cobrir (colisão, roubo, terceiros), franquia, assistência 24h e os erros que encarecem o prêmio.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "readingMinutes": 6,
+  "answer": "Cote o seguro do seminovo antes de fechar a compra, com o modelo, ano e versão exatos e o seu perfil: o prêmio muda conforme o valor do carro na tabela de referência, o CEP de pernoite, a idade do condutor e o uso. Compare cobertura de colisão, roubo e furto, danos a terceiros, franquia e assistência 24h — apólice barata com franquia alta pode sair cara no primeiro sinistro.",
+  "image": "/images/editorial/seguro-de-carro-usado-como-cotar-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, com veículos seminovos em exposição",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Cote antes de fechar a compra",
+    "Franquia muda o custo real",
+    "Terceiros é cobertura separada"
+  ],
+  "sections": [
+    {
+      "id": "cotar-antes",
+      "title": "1. Cote antes de fechar: o seguro entra no custo do carro",
+      "paragraphs": [
+        "O seguro é um dos maiores custos anuais de um seminovo — e varia muito entre modelos do mesmo ano e valor parecido. Um carro com alto índice de roubo ou peças caras pode pagar prêmio bem maior que outro equivalente. Por isso a cotação vem antes da assinatura: com modelo, ano, versão e o seu CEP, o corretor ou a seguradora calcula o valor real para o seu perfil.",
+        "Faça a cotação daquele exemplar ou de um idêntico em modelo e versão, nunca de um carro 'parecido'. Informe uso (particular, trabalho, aplicativo), onde o carro pernoita e quem são os condutores. Dado errado na cotação vira prêmio errado — e pode virar problema na hora do sinistro."
+      ]
+    },
+    {
+      "id": "coberturas",
+      "title": "2. O que a apólice cobre: colisão, roubo e terceiros",
+      "paragraphs": [
+        "A cobertura compreensiva reúne, em geral, colisão, incêndio, roubo e furto do próprio carro. A cobertura de danos a terceiros (materiais e corporais) é um item à parte, com limite contratado: é ela que paga o conserto do outro veículo e despesas de vítimas em um acidente com culpa sua. Vidros, faróis e lanternas costumam ser coberturas adicionais.",
+        "Leia os limites de cada cobertura e o que está excluído. Assistência 24h com guincho, chaveiro e carro reserva varia por plano e por quilometragem — confira o raio de atendimento a partir de Curitiba e da região metropolitana, que é onde o carro roda de verdade."
+      ],
+      "bullets": [
+        "Compreensiva: colisão, incêndio, roubo e furto do próprio carro.",
+        "Terceiros: cobertura separada, com limite — confira o valor contratado.",
+        "Vidros e acessórios: em geral são coberturas adicionais.",
+        "Assistência 24h: confira guincho, raio de atendimento e carro reserva."
+      ]
+    },
+    {
+      "id": "franquia",
+      "title": "3. Franquia: o valor que sai do seu bolso no sinistro",
+      "paragraphs": [
+        "Franquia é a parte do conserto que o segurado paga quando aciona a cobertura de colisão. Apólices com franquia reduzida custam mais por mês; com franquia majorada, custam menos — mas o primeiro reparo pesa no bolso. Compare o prêmio anual somado à franquia, não só a parcela do seguro.",
+        "Para quem roda pouco e tem reserva, franquia maior pode fazer sentido. Para quem depende do carro todo dia e não tem folga, franquia menor evita que um sinistro vire dívida. A escolha certa depende do seu uso e da sua reserva, não de uma regra geral."
+      ]
+    },
+    {
+      "id": "perfil-valor",
+      "title": "4. O que muda o preço: perfil, CEP e valor do carro",
+      "paragraphs": [
+        "A seguradora precifica o risco: idade e tempo de habilitação do condutor, CEP de pernoite e de circulação, uso do veículo, histórico de sinistros e bônus acumulado sem sinistro. O valor segurado acompanha a tabela de referência do modelo — por isso seminovo mais valorizado paga prêmio maior.",
+        "Bônus é patrimônio: cada ano sem sinistro reduz o prêmio na renovação. Ao trocar de carro, o bônus acompanha o segurado, não o veículo. Informe a troca à seguradora e faça a endosso da apólice no ato da compra para não rodar descoberto entre a saída da loja e a regularização."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Seguro decidido junto com a compra do seminovo",
+      "paragraphs": [
+        "O roteiro prático: escolha o carro, cote o seguro com os dados exatos dele e do seu perfil, some prêmio e franquia ao custo total do primeiro ano — junto com IPVA, transferência e revisões — e só então feche. Se o seguro daquele modelo estourar o orçamento, outro carro de valor parecido pode custar bem menos para manter.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você avalia os seminovos do estoque atual com calma, pode dar o seu usado na troca e monta o custo completo antes de decidir. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Vale a pena fazer seguro de carro usado?",
+      "a": "Para a maioria dos donos, sim: roubo, furto e colisão com terceiros geram prejuízos muito maiores que o prêmio anual. A decisão passa pelo valor do carro, onde ele roda e pernoita e pela sua reserva para imprevistos."
+    },
+    {
+      "q": "Quando devo cotar o seguro do seminovo?",
+      "a": "Antes de fechar a compra, com modelo, ano e versão exatos e o seu perfil de condutor e CEP. O prêmio varia muito entre modelos e muda o custo total do carro no primeiro ano."
+    },
+    {
+      "q": "O que é franquia do seguro?",
+      "a": "É o valor que o segurado paga do próprio bolso no conserto quando aciona a cobertura de colisão. Franquia menor encarece o prêmio; franquia maior barateia o prêmio e pesa mais no sinistro."
+    },
+    {
+      "q": "Seguro cobre dano ao carro de outra pessoa?",
+      "a": "Só se a apólice tiver a cobertura de danos a terceiros (responsabilidade civil facultativa), com limite contratado. Confira esse item e o valor dele antes de assinar."
+    },
+    {
+      "q": "Onde compro seminovo em Curitiba para montar o custo completo?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "SUSEP: informações ao consumidor sobre seguros de automóveis",
+      "url": "https://www.gov.br/susep/pt-br"
+    },
+    {
+      "name": "Tabela Fipe: consulta de preços médios de veículos",
+      "url": "https://veiculos.fipe.org.br"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "custo-de-manter-suv-seminovo-curitiba",
+    "financiamento-entrada-cet-custo-total",
+    "checklist-comprar-carro-usado-curitiba"
+  ],
+  "videos": []
+},
+{
+  "slug": "bateria-do-seminovo-sinais-teste-troca-curitiba",
+  "title": "Bateria do seminovo: sinais de fim de vida, teste e troca",
+  "description": "Bateria de seminovo em Curitiba: sinais de fim de vida (partida pesada, luzes fracas), como testar carga e alternador antes de comprar, vida útil típica e o que conferir na troca.",
+  "category": "Manutenção",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "readingMinutes": 6,
+  "answer": "Bateria de carro dura, em geral, de 2 a 4 anos conforme uso e clima. Os sinais de fim de vida são partida pesada ou lenta, luzes e painel fracos na partida, necessidade frequente de carga auxiliar e idade avançada sem registro de troca. Antes de comprar um seminovo, peça o teste de carga da bateria e do alternador: é rápido, barato e evita ficar a pé na primeira semana.",
+  "image": "/images/editorial/bateria-do-seminovo-sinais-teste-troca-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, loja de compra, venda e troca de veículos",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Partida pesada é o 1º sinal",
+    "Teste de carga antes de comprar",
+    "Vida útil típica: 2 a 4 anos"
+  ],
+  "sections": [
+    {
+      "id": "sinais",
+      "title": "1. Sinais de que a bateria está no fim",
+      "paragraphs": [
+        "O sintoma clássico é a partida pesada: o motor de arranque gira devagar, com som arrastado, principalmente na primeira partida do dia ou após o carro ficar parado no fim de semana. Luzes internas e do painel enfraquecendo no momento da partida e relógio ou rádio resetando sozinhos apontam na mesma direção.",
+        "Outros sinais: necessidade de 'chupeta' mais de uma vez, bornes com zinabre (aquela crosta esbranquiçada ou esverdeada), caixa da bateria estufada e idade desconhecida ou acima de 3 anos sem nota de troca. Um sintoma isolado pode ser outro defeito — por isso o próximo passo é testar, não trocar no escuro."
+      ]
+    },
+    {
+      "id": "teste",
+      "title": "2. O teste que separa bateria fraca de alternador ruim",
+      "paragraphs": [
+        "Oficinas e lojas de bateria medem a tensão e a capacidade de partida da bateria com testador eletrônico e conferem se o alternador está carregando dentro da faixa prevista pelo fabricante. O teste é rápido e, em geral, gratuito onde a troca é feita — e distingue três cenários: bateria no fim, alternador sem carregar ou consumo parado (fuga de corrente) descarregando o carro desligado.",
+        "Antes de comprar um seminovo, peça esse teste e anote o resultado. Bateria reprovada é item de negociação objetivo: ou a loja troca antes da entrega, ou o valor entra na conta do primeiro mês, como pneu no fim da vida e revisão vencendo."
+      ],
+      "bullets": [
+        "Partida lenta ou pesada, sobretudo na 1ª partida do dia.",
+        "Luzes e painel fracos no momento da partida.",
+        "Bornes com zinabre, caixa estufada ou idade acima de 3 anos.",
+        "Teste eletrônico confirma: bateria, alternador ou fuga de corrente."
+      ]
+    },
+    {
+      "id": "vida-util",
+      "title": "3. Quanto dura e o que encurta a vida da bateria",
+      "paragraphs": [
+        "A vida útil típica fica entre 2 e 4 anos. Encurtam esse prazo: trajetos muito curtos e frequentes (o alternador não repõe a carga da partida), carro parado por semanas, calor intenso no cofre do motor, acessórios ligados com o motor desligado e alternador carregando fora da faixa, para mais ou para menos.",
+        "Em Curitiba, o inverno com manhãs frias é quando a bateria fraca costuma 'entregar' de vez: o óleo do motor fica mais viscoso, a partida exige mais e a bateria já envelhecida não acompanha. Trocar preventivamente no outono, com teste reprovado, custa menos que guincho e atraso no dia mais frio do ano."
+      ]
+    },
+    {
+      "id": "troca",
+      "title": "4. Na troca: amperagem certa e registro da data",
+      "paragraphs": [
+        "A bateria nova deve respeitar a capacidade (Ah) e a corrente de partida previstas no manual daquele modelo — menor que o especificado encurta a vida útil e pode deixar o carro na mão; maior sem necessidade é gasto à toa. Confira também o tamanho físico e a posição dos polos, que variam entre modelos.",
+        "Guarde a nota com a data da troca e o certificado de garantia da bateria: é esse registro que comprova a idade do componente na revenda do carro e aciona a garantia se ela falhar cedo. Descarte a bateria velha na própria loja ou em ponto de coleta — ela é resíduo perigoso e tem logística reversa obrigatória do fabricante."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Bateria no checklist de compra do seminovo",
+      "paragraphs": [
+        "Inclua a bateria no teste de rodagem e na avaliação do seminovo: ligue o carro frio, observe a partida, teste faróis, ar-condicionado e vidros com o motor ligado e pergunte a idade da bateria e se há nota da última troca. Item barato de testar, caro de ignorar na primeira semana de uso.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você avalia os seminovos do estoque atual com calma, pode dar o seu usado na troca e confere os itens de desgaste antes de fechar. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quanto tempo dura a bateria de um carro?",
+      "a": "Em geral de 2 a 4 anos, conforme uso, clima e estado do alternador. Trajetos muito curtos, carro parado por semanas e calor intenso encurtam esse prazo."
+    },
+    {
+      "q": "Como saber se o problema é bateria ou alternador?",
+      "a": "Com o teste eletrônico em oficina ou loja de baterias: ele mede a capacidade de partida da bateria e a carga do alternador. Partida pesada com alternador carregando bem indica bateria no fim."
+    },
+    {
+      "q": "Bateria fraca é motivo para descontar no seminovo?",
+      "a": "É item objetivo de negociação: com o teste reprovado, ou a loja troca antes da entrega, ou o custo da troca entra na conta do primeiro mês, como pneu gasto e revisão vencendo."
+    },
+    {
+      "q": "Posso colocar uma bateria de amperagem maior?",
+      "a": "Siga a capacidade e a corrente de partida do manual do modelo. Menor que o especificado encurta a vida útil; maior sem previsão não traz benefício e pode não caber no alojamento."
+    },
+    {
+      "q": "Onde avalio seminovo com checklist completo em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "manutencao-preventiva-seminovo-revisao-freios-suspensao-curitiba",
+    "checklist-comprar-carro-usado-curitiba",
+    "ar-condicionado-do-seminovo-o-que-testar-curitiba"
+  ],
+  "videos": []
 }
 ];
