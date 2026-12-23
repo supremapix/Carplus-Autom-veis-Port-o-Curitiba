@@ -2803,5 +2803,242 @@ export const blogPosts: BlogPost[] = [
     "ar-condicionado-do-seminovo-o-que-testar-curitiba"
   ],
   "videos": []
+},
+{
+  "slug": "correia-dentada-ou-corrente-de-comando-seminovo-curitiba",
+  "title": "Correia dentada ou corrente de comando: o que conferir no seminovo",
+  "description": "Correia dentada ou corrente de comando no seminovo: diferença entre os dois sistemas, intervalos de troca do manual, sinais de desgaste, o prejuízo do rompimento e o que pedir de comprovante antes de comprar em Curitiba.",
+  "category": "Manutenção",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "readingMinutes": 6,
+  "answer": "Descubra no manual do modelo se o motor usa correia dentada ou corrente de comando antes de comprar o seminovo. A correia tem intervalo de troca definido (em km ou anos) e, sem comprovante da última troca, deve ser substituída preventivamente logo após a compra — se romper com o motor girando, o prejuízo é grande. A corrente não tem troca programada, mas pede óleo em dia e atenção a ruídos na partida a frio.",
+  "image": "/images/editorial/correia-dentada-ou-corrente-de-comando-seminovo-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, com veículos seminovos em exposição",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Confira o manual do modelo",
+    "Sem comprovante, troque a correia",
+    "Corrente pede óleo em dia"
+  ],
+  "sections": [
+    {
+      "id": "diferenca",
+      "title": "1. Correia dentada x corrente de comando: a diferença",
+      "paragraphs": [
+        "Os dois sistemas fazem a mesma função: sincronizar o giro do virabrequim com o comando de válvulas, para pistões e válvulas se moverem no tempo certo. A correia dentada é de borracha reforçada, trabalha fora do bloco (em geral sob capa plástica) e é silenciosa e barata de produzir. A corrente de comando é metálica, trabalha dentro do motor banhada em óleo e foi projetada para durar a vida útil do motor.",
+        "Não existe sistema 'melhor' em abstrato: existe o sistema daquele motor, definido pelo fabricante. O que muda para o dono do seminovo é a rotina: correia exige troca programada; corrente exige manutenção do óleo rigorosamente em dia e atenção a ruídos."
+      ]
+    },
+    {
+      "id": "intervalo",
+      "title": "2. Intervalo de troca da correia: vale o manual daquele motor",
+      "paragraphs": [
+        "Cada motor tem seu intervalo de troca da correia dentada, em quilômetros ou em anos — o que vier primeiro — definido no manual do proprietário. Não use número de outro modelo como referência: motores da mesma marca podem ter intervalos bem diferentes, e a troca costuma incluir tensionador e, em muitos casos, a bomba d'água quando ela é movida pela correia.",
+        "Em carro que roda pouco, o prazo em anos manda: a borracha envelhece mesmo com o carro parado. Seminovo com quilometragem baixa, mas com anos de uso e sem registro de troca, está com a correia vencida pelo tempo do mesmo jeito."
+      ],
+      "bullets": [
+        "Intervalo é do manual daquele motor, em km ou anos — o que vier primeiro.",
+        "Troca completa: correia + tensionador (e bomba d'água quando aplicável).",
+        "Carro que roda pouco também vence a correia pelo tempo.",
+        "Sem nota ou registro da troca, considere a correia vencida."
+      ]
+    },
+    {
+      "id": "rompimento",
+      "title": "3. Se a correia romper: por que o prejuízo é grande",
+      "paragraphs": [
+        "Na maioria dos motores atuais, o rompimento da correia com o motor girando faz pistões e válvulas se chocarem: válvulas empenam, o cabeçote precisa de retífica e, em casos piores, pistões e o próprio motor são danificados. O conserto custa muitas vezes o valor da troca preventiva — por isso a correia é item de checklist, não detalhe.",
+        "Os sinais de alerta nem sempre aparecem: correia ressecada ou com trincas só se vê desmontando a capa de proteção, e muitos motores nem permitem inspeção visual simples. Ruído de chiado na região da correia, vazamento de óleo ou de água sobre ela e partida difícil pedem avaliação imediata, sem esperar o prazo."
+      ]
+    },
+    {
+      "id": "corrente",
+      "title": "4. Corrente de comando: sem troca programada, mas não 'eterna'",
+      "paragraphs": [
+        "A corrente não tem intervalo de troca no plano de manutenção, mas depende do óleo do motor: óleo vencido, fora da especificação ou com nível baixo acelera o desgaste da corrente, dos tensionadores hidráulicos e das guias. Motor com corrente e manutenção negligenciada pode apresentar ruído metálico de 'chocalho' nos primeiros segundos da partida a frio — sinal clássico de folga no conjunto.",
+        "Corrente esticada ou tensionador falhando tira o motor do ponto e acende a luz de injeção; ignorado, o problema evolui para dano interno. Antes de comprar um seminovo com corrente, ouça a partida a frio com o capô aberto e confira o histórico de trocas de óleo: ele vale mais que a quilometragem no painel."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. Correia e corrente no checklist de compra do seminovo",
+      "paragraphs": [
+        "Pergunte objetivamente: este motor usa correia ou corrente? Se correia, quando foi a última troca e há nota fiscal ou registro no manual? Se corrente, como está o histórico de trocas de óleo e há ruído na partida a frio? Resposta vaga sobre correia é custo certo no primeiro mês: some a troca completa ao preço do carro antes de comparar com outro exemplar.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você avalia os seminovos do estoque atual com calma, pode dar o seu usado na troca e confere os itens de desgaste e manutenção antes de fechar. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Como sei se meu carro usa correia dentada ou corrente de comando?",
+      "a": "Pelo manual do proprietário daquele modelo e ano, ou consultando a ficha do motor. Não dá para concluir olhando por fora: o mesmo modelo pode ter motores com sistemas diferentes conforme a versão."
+    },
+    {
+      "q": "De quanto em quanto tempo troca a correia dentada?",
+      "a": "No intervalo do manual daquele motor, em quilômetros ou anos — o que vier primeiro. Sem comprovante da última troca em um seminovo, o seguro é trocar preventivamente logo após a compra."
+    },
+    {
+      "q": "O que acontece se a correia dentada romper?",
+      "a": "Na maioria dos motores atuais, pistões e válvulas se chocam: válvulas empenam e o cabeçote precisa de retífica. O conserto custa muitas vezes a troca preventiva da correia."
+    },
+    {
+      "q": "Corrente de comando precisa trocar?",
+      "a": "Não há troca programada, mas ela depende de óleo correto e em dia. Ruído metálico na partida a frio indica folga no conjunto e pede avaliação — ignorado, pode tirar o motor do ponto."
+    },
+    {
+      "q": "Onde avalio seminovo com checklist de manutenção em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Governo federal: consulta sobre recall de veículos",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-consulta-sobre-recall-de-veiculos"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "manutencao-preventiva-seminovo-revisao-freios-suspensao-curitiba",
+    "cambio-automatico-oleo-manutencao-seminovo-curitiba",
+    "checklist-comprar-carro-usado-curitiba"
+  ],
+  "videos": []
+},
+{
+  "slug": "diesel-ou-flex-quem-roda-muito-curitiba",
+  "title": "Diesel ou flex para quem roda muito: como decidir no seminovo",
+  "description": "Diesel ou flex para quem roda muito em Curitiba: autonomia e torque do diesel, custo e simplicidade do flex, DPF e fluido de escape (Arla) nos diesel modernos, conta de custo por quilômetro e o que avaliar no seminovo.",
+  "category": "Compra consciente",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "readingMinutes": 6,
+  "answer": "Para quem roda muito, a decisão entre diesel e flex é conta de custo por quilômetro somada ao tipo de uso: o diesel costuma gastar menos combustível e ter mais autonomia e torque, mas o seminovo diesel custa mais caro, a manutenção é mais especializada e os modelos modernos pedem fluido de escape (Arla 32) e cuidados com o filtro de partículas (DPF). Quem roda muito em estrada tende a aproveitar o diesel; quem mistura cidade e estrada com rodagem moderada costuma ficar melhor no flex.",
+  "image": "/images/editorial/diesel-ou-flex-quem-roda-muito-curitiba.svg",
+  "imageAlt": "Foto real da Carplus Autos no Portão, em Curitiba, loja de compra, venda e troca de veículos",
+  "imageCaption": "Foto real da Carplus Autos, no Portão, em Curitiba. Não indica disponibilidade de um veículo específico; consulte o estoque atual.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Decida pelo custo por km",
+    "Diesel moderno pede Arla 32",
+    "Estrada favorece o diesel"
+  ],
+  "sections": [
+    {
+      "id": "conta",
+      "title": "1. A conta certa: custo por quilômetro, não só o preço do litro",
+      "paragraphs": [
+        "Comparar só o preço do litro engana: o que importa é quanto o carro gasta para rodar 1 km com cada combustível, somado a manutenção, seguro, IPVA e desvalorização. Motores diesel costumam consumir menos litros por quilômetro e ter tanques com maior autonomia — vantagem que cresce com a rodagem mensal alta.",
+        "Faça a conta com a sua rodagem real: quilômetros por mês, proporção cidade/estrada e o consumo daquele modelo na etiqueta do Inmetro e em uso real. Rodagem baixa dilui a economia do diesel e não compensa o preço maior do seminovo diesel; rodagem alta faz o contrário."
+      ]
+    },
+    {
+      "id": "diesel",
+      "title": "2. Diesel: autonomia, torque e os cuidados dos modelos modernos",
+      "paragraphs": [
+        "O diesel entrega torque forte em baixa rotação — bom para estrada, carga e reboque — e revisões em geral mais espaçadas. Em compensação, injeção de alta pressão, turbo e periféricos têm manutenção mais cara e pedem oficina familiarizada com diesel e combustível de boa procedência.",
+        "Os diesel modernos têm dois itens que o comprador de seminovo precisa conhecer: o filtro de partículas (DPF), que precisa de rodagem em estrada para regenerar e sofre com uso só urbano de trajetos curtos, e o fluido de escape (Arla 32), cujo aviso de nível baixo no painel não pode ser ignorado — sem ele, o sistema limita o funcionamento do veículo. No vídeo do canal oficial, a Carplus explica o que significa esse aviso."
+      ],
+      "bullets": [
+        "Autonomia maior e torque forte: perfil de estrada e carga.",
+        "Manutenção mais especializada e peças mais caras.",
+        "DPF sofre com uso exclusivamente urbano e curto.",
+        "Aviso de fluido de escape (Arla 32) baixo exige reposição — não ignore."
+      ]
+    },
+    {
+      "id": "flex",
+      "title": "3. Flex: simplicidade, rede ampla e etanol na conta",
+      "paragraphs": [
+        "O seminovo flex é mais barato de comprar e de manter, qualquer oficina atende e a oferta de modelos é muito maior. Quem roda muito pode usar o etanol quando a relação de preço com a gasolina compensar pelo consumo maior do etanol — a conta clássica compara o preço do litro do etanol com o da gasolina considerando que o consumo com etanol é maior.",
+        "Para uso misto cidade/estrada e rodagem moderada, o flex costuma vencer no custo total: preço de compra menor, seguro em geral mais baixo e manutenção simples pesam mais que a diferença de consumo."
+      ]
+    },
+    {
+      "id": "perfil",
+      "title": "4. Decida pelo seu perfil de rodagem",
+      "paragraphs": [
+        "Roda muito em estrada, com carga ou reboque, e pretende ficar anos com o carro? O diesel tende a se pagar — desde que o exemplar tenha histórico de manutenção comprovado. Roda muito, mas quase tudo dentro de Curitiba e da região metropolitana, com trajetos curtos? O flex evita os problemas de DPF e custa menos para manter. Uso misto com rodagem média? Compare o custo por quilômetro dos dois com os preços atuais antes de decidir.",
+        "Evite decidir pelo 'diesel dura mais' ou pelo 'flex é mais barato' sem números: durabilidade depende da manutenção que o carro recebeu, e seminovo diesel mal cuidado é o mais caro dos dois mundos."
+      ]
+    },
+    {
+      "id": "compra",
+      "title": "5. O que avaliar no seminovo diesel ou flex antes de fechar",
+      "paragraphs": [
+        "No diesel: histórico de revisões, procedência do combustível quando possível, funcionamento do turbo, fumaça anormal no escapamento, avisos de DPF e de fluido de escape no painel e partida a frio. No flex: consumo coerente com o modelo, sistema de partida a frio (nos modelos que o têm), velas e cabos e histórico de trocas de óleo. Nos dois: some seguro, IPVA e a primeira revisão ao custo do primeiro ano.",
+        "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, você avalia os seminovos do estoque atual com calma, pode dar o seu usado na troca e monta a conta do custo por quilômetro antes de decidir. Confirme a disponibilidade pelo WhatsApp (41) 98874-0258."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Diesel vale a pena para quem roda muito?",
+      "a": "Tende a valer para rodagem alta em estrada: menor consumo por quilômetro, mais autonomia e torque. Mas o seminovo diesel custa mais e a manutenção é mais cara — a conta é o custo total por quilômetro, não só o combustível."
+    },
+    {
+      "q": "O que é o aviso de fluido de escape diesel baixo?",
+      "a": "É o alerta do sistema que usa Arla 32 para tratar os gases nos diesel modernos. Com o nível baixo, é preciso repor o fluido; ignorar o aviso pode limitar o funcionamento do veículo, conforme o manual do modelo."
+    },
+    {
+      "q": "Carro diesel pode rodar só na cidade?",
+      "a": "Pode, mas o filtro de partículas (DPF) precisa de rodagem em estrada para regenerar; uso só urbano e curto favorece entupimento e manutenção extra. Quem roda só na cidade costuma ficar melhor no flex."
+    },
+    {
+      "q": "Etanol compensa para quem roda muito?",
+      "a": "Quando o preço do litro do etanol, comparado ao da gasolina, compensa o consumo maior do etanol naquele modelo. Faça a conta com o consumo real do carro, não com uma regra fixa."
+    },
+    {
+      "q": "Onde compro seminovo diesel ou flex em Curitiba?",
+      "a": "Na Carplus Autos, na Av. Pres. Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, conforme o estoque atual. WhatsApp (41) 98874-0258."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inmetro: Programa Brasileiro de Etiquetagem Veicular (consumo por modelo)",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem"
+    },
+    {
+      "name": "Tabela Fipe: consulta de preços médios de veículos",
+      "url": "https://veiculos.fipe.org.br"
+    },
+    {
+      "name": "Detran-PR: serviços ao cidadão e veículos",
+      "url": "https://www.detran.pr.gov.br/servicos/Veiculo"
+    }
+  ],
+  "cta": {
+    "label": "Ver o estoque atual",
+    "href": "/estoque"
+  },
+  "relatedSlugs": [
+    "primeiro-carro-trabalhar-aplicativo-curitiba",
+    "custo-de-manter-suv-seminovo-curitiba",
+    "seminovo-ou-zero-km-custo-total-curitiba"
+  ],
+  "videos": [
+    {
+      "id": "rgWHAasHG4M",
+      "title": "Aviso de fluido de escape diesel baixo: o que significa? | Carplus"
+    }
+  ]
 }
 ];
